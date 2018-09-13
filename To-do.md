@@ -1,0 +1,3 @@
+* Update OSS_ResourceManager with a reference table that dynamically keeps track of resource references; should be as efficient as possible to reduce overhead down the line.
+* Replace OSS_Timer and OSS_TimeLine - either combine functionality of the two or place in a single file.
+* Implement control mapping and player I/O interface.
