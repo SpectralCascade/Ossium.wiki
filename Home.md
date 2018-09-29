@@ -1,6 +1,6 @@
 # Welcome to the Ossium wiki!
 
-This wiki will contain the documentation for Ossium, a bare-bones 2D game engine built upon SDL 2.
+This wiki will contain the documentation for Ossium, a bare-bones 2D game engine built upon SDL2.
 
 ## Current Status
 
