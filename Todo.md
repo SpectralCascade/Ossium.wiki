@@ -1,6 +1,6 @@
 ## Incomplete tasks:
 * Remove all 'OSS_' prefixes and implement namespace ossium {} instead
-*** Implement an Entity Component System**
+* **Implement an Entity Component System**
 * Implement control mapping and player I/O interface
 * Write up initial documentation for engine
 * Create unit tests for all modules
