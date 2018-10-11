@@ -1,10 +1,12 @@
 ## Incomplete tasks:
-* Implement control mapping and player I/O interface.
-* Write up initial documentation for engine.
-* Create unit tests for all modules.
+* Remove all 'OSS_' prefixes and implement namespace ossium {} instead
+* Implement a basic Entity Component System
+* Implement control mapping and player I/O interface
+* Write up initial documentation for engine
+* Create unit tests for all modules
 * Improve OSS_Text by implementing multi-line (text wrapping) support as well as Right-To-Left text support
 * Implement CSV spreadsheet import/export
 * Create basic localisation system for strings and OSS_Text (explore Unicode support), probably using CSV files
 
 ## Completed tasks:
-* Replace OSS_Timer and OSS_TimeLine - either combine functionality of the two or place in a single file.
+* Replace OSS_Timer and OSS_TimeLine - either combine functionality of the two or place in a single file
