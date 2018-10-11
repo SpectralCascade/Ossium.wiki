@@ -1,8 +1,10 @@
 ## Incomplete tasks:
-* Implement support for composite resource loading with sufficient referential integrity.
 * Implement control mapping and player I/O interface.
-* Write up documentation for engine.
+* Write up initial documentation for engine.
 * Create unit tests for all modules.
+* Improve OSS_Text by implementing multi-line (text wrapping) support as well as Right-To-Left text support
+* Implement CSV spreadsheet import/export
+* Create basic localisation system for strings and OSS_Text (explore Unicode support), probably using CSV files
 
 ## Completed tasks:
 * Replace OSS_Timer and OSS_TimeLine - either combine functionality of the two or place in a single file.
