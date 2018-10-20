@@ -1,4 +1,5 @@
 ## Incomplete tasks:
+* Create a renderer class supporting rendering layers and culling
 * **Implement an Entity Component System**
 * Implement control mapping and player I/O interface
 * Write up initial documentation for engine
