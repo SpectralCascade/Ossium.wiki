@@ -1,5 +1,4 @@
 ## Incomplete tasks:
-* Create a renderer class supporting rendering layers and culling
 * **Implement an Entity Component System**
 * Implement control mapping and player I/O interface
 * Write up initial documentation for engine
@@ -11,3 +10,4 @@
 ## Completed tasks:
 * Replace OSS_Timer and OSS_TimeLine - either combine functionality of the two or place in a single file
 * Remove all 'OSS_' prefixes and implement namespace ossium {} instead
+* Create a renderer class supporting rendering layers and culling
