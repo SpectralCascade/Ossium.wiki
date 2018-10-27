@@ -1,6 +1,7 @@
 ## Incomplete tasks:
 * **Implement an Entity Component System**
 * Implement control mapping and player I/O interface
+* Implement a sound controller class for music and SFX
 * Write up initial documentation for engine
 * Create unit tests for all modules
 * Improve the Text class by implementing multi-line (text wrapping) support as well as Right-To-Left text support
