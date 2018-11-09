@@ -1,4 +1,5 @@
 ## Incomplete tasks:
+* **Add copy constructors where needed and refactor code**
 * Implement a data-driven GameEntity system (with spawners and schemas) 
 * Implement control mapping and player I/O interface
 * Implement a sound controller class for music and SFX
