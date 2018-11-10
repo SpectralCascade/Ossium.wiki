@@ -1,6 +1,7 @@
 ## Incomplete tasks:
 * Basic string compression/hashing
 * Memory managers - stack and heap preallocation, etc.
+* Texture atlas import and export
 * Serialization system
 * Implement a data-driven GameEntity system (with spawners and schemas) 
 * Implement control mapping and player I/O interface
