@@ -1,4 +1,5 @@
 ## Incomplete tasks:
+* Basic string compression/hashing
 * Memory managers - stack and heap preallocation, etc.
 * Serialization system
 * Implement a data-driven GameEntity system (with spawners and schemas) 
