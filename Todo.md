@@ -1,5 +1,5 @@
 ## Incomplete tasks:
-* **Add copy constructors where needed and refactor code**
+* Memory managers - stack and heap preallocation, etc.
 * Implement a data-driven GameEntity system (with spawners and schemas) 
 * Implement control mapping and player I/O interface
 * Implement a sound controller class for music and SFX
@@ -13,3 +13,4 @@
 * Replace OSS_Timer and OSS_TimeLine - either combine functionality of the two or place in a single file
 * Remove all 'OSS_' prefixes and implement namespace ossium {} instead
 * Create a renderer class supporting rendering layers and culling
+* Add copy constructors where needed and refactor code
