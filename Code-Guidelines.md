@@ -2,3 +2,4 @@
 1. Indentation brackets { and } should always be on a new line (for sake of consistency)
 2. Always add a copy constructor and assignment operator = overload to classes. By default these should be encapsulated as private so that copies may not be made (with some exceptions, e.g. classes that instantiate to objects with low-memory usage)
 3. Wrap new classes and files with the `ossium` namespace.
+4. Cache the count when doing for loops, e.g. `for (int i = 0, counti = myarray.GetSize(); i < counti; i++)`
