@@ -1,8 +1,6 @@
 ## Incomplete tasks:
 * Basic string compression/hashing
 * Memory managers - stack and heap preallocation, etc.
-* Texture atlas import and export
-* Serialization system
 * Implement a data-driven GameEntity system (with spawners and schemas) 
 * Implement control mapping and player I/O interface
 * Implement a sound controller class for music and SFX
@@ -17,3 +15,5 @@
 * Remove all 'OSS_' prefixes and implement namespace ossium {} instead
 * Create a renderer class supporting rendering layers and culling
 * Add copy constructors where needed and refactor code
+* Serialization system
+* Texture atlas import and export
