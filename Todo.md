@@ -18,3 +18,4 @@
 * Add copy constructors where needed and refactor code
 * Serialization system
 * Texture atlas import and export
+* Implement basic ECS
