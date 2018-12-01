@@ -1,7 +1,8 @@
 ## Incomplete tasks:
+* Improve ECS usage with component controllers
 * Basic string compression/hashing
 * Memory managers - stack and heap preallocation, etc.
-* Implement a data-driven GameEntity system (with spawners and schemas) 
+* Implement a data-driven GameEntity system (with spawners and schemas)
 * Implement control mapping and player I/O interface
 * Implement a sound controller class for music and SFX
 * Write up initial documentation for engine
