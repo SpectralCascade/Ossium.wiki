@@ -7,4 +7,4 @@ This wiki will contain the documentation for Ossium, a bare-bones 2D game engine
 Development of Ossium has only just started - as such the documentation has yet to take form.
 However, the header files should contain sufficient comments to get the general idea of what each function,
 class and method is for. The main.cpp file is currently just a placeholder for testing features as they
-are implemented. Most recently, a renderer wrapper class with layer support has been implemented.
+are implemented. Most recently, a compile-time based Entity Component System has been implemented.
