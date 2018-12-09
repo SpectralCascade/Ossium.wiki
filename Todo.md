@@ -1,5 +1,5 @@
 ## Incomplete tasks:
-* Improve ECS usage with component controllers
+* Refactor ECS (possibly use CRTP for component polymorphism)
 * Basic string compression/hashing
 * Memory managers - stack and heap preallocation, etc.
 * Implement a data-driven GameEntity system (with spawners and schemas)
