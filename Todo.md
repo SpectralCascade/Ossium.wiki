@@ -1,4 +1,5 @@
 ## Incomplete tasks:
+* Implement a basic callback event system
 * Refactor ECS (possibly use CRTP for component polymorphism along with SFINAE for method detection)
 * Basic string compression/hashing
 * Memory managers - stack and heap preallocation, etc.
