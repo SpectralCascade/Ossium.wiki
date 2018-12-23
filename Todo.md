@@ -1,6 +1,6 @@
 ## Incomplete tasks:
 * Implement a basic callback event system
-* Refactor ECS (possibly use CRTP for component polymorphism along with SFINAE for method detection)
+* Refactor ECS (possibly use SFINAE for method detection? CRTP will not be possible, as it is not generic enough)
 * Basic string compression/hashing
 * Memory managers - stack and heap preallocation, etc.
 * Implement a data-driven GameEntity system (with spawners and schemas)
