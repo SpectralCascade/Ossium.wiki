@@ -4,6 +4,7 @@
 * Refactor serialisation
 
 ## Incomplete tasks:
+* Create some simple random utility classes/functions
 * Refactor ECS (possibly use SFINAE for method detection? CRTP will not be possible, as it is not generic enough)
 * Basic string compression/hashing
 * Memory managers - stack and heap preallocation, etc.
