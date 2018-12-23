@@ -1,5 +1,9 @@
-## Incomplete tasks:
+## In-progress tasks
+* Create unit tests for all modules
 * Implement a basic callback event system
+* Refactor serialisation
+
+## Incomplete tasks:
 * Refactor ECS (possibly use SFINAE for method detection? CRTP will not be possible, as it is not generic enough)
 * Basic string compression/hashing
 * Memory managers - stack and heap preallocation, etc.
@@ -7,7 +11,6 @@
 * Implement control mapping and player I/O interface
 * Implement a sound controller class for music and SFX
 * Write up initial documentation for engine
-* Create unit tests for all modules
 * Improve the Text class by implementing multi-line (text wrapping) support as well as Right-To-Left text support
 * Implement CSV spreadsheet import/export
 * Create basic localisation system for strings and OSS_Text (explore Unicode support), probably using CSV files
