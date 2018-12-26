@@ -1,9 +1,10 @@
 ## In-progress tasks
-* Refactor tree.h to perform hashed string comparisons, and use iteration instead of recursion
 * Create unit tests for all modules
 * Implement a basic callback event system
 
 ## Incomplete tasks:
+* OPTIMISATION: Benchmark std::string. Would it be best to use another string class implementation?
+* OPTIMISATION: Refactor tree.h to perform hashed string comparisons (maybe CRC-32?), and use iteration instead of recursion
 * Refactor serialisation
 * Create some simple random utility classes/functions
 * Refactor ECS (possibly use SFINAE for method detection? CRTP will not be possible, as it is not generic enough)
