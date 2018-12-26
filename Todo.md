@@ -1,5 +1,5 @@
 ## In-progress tasks
-* Refactor tree.h to use iteration instead of recursion, and implement a multiple name matching findAll() overload
+* Refactor tree.h to perform hashed string comparisons, and use iteration instead of recursion
 * Create unit tests for all modules
 * Implement a basic callback event system
 
