@@ -1,9 +1,10 @@
 ## In-progress tasks
+* Refactor tree.h to use iteration instead of recursion, and implement a multiple name matching findAll() overload
 * Create unit tests for all modules
 * Implement a basic callback event system
-* Refactor serialisation
 
 ## Incomplete tasks:
+* Refactor serialisation
 * Create some simple random utility classes/functions
 * Refactor ECS (possibly use SFINAE for method detection? CRTP will not be possible, as it is not generic enough)
 * Basic string compression/hashing
