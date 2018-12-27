@@ -4,7 +4,7 @@
 * Investigate implementation and use of CVars in quake-based game engines; would it be beneficial to use a similar system?
 
 ## Incomplete tasks:
-* OPTIMISATION: Benchmark std::string. Would it be best to use another string class implementation?
+* OPTIMISATION (investigation): Benchmark std::string. Would it be best to use another string class implementation?
 * OPTIMISATION: Refactor tree.h to perform hashed string comparisons (maybe CRC-32?), and use iteration instead of recursion
 * Refactor serialisation
 * Create some simple random utility classes/functions
