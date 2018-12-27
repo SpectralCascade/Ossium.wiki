@@ -1,6 +1,7 @@
 ## In-progress tasks
 * Create unit tests for all modules
 * Implement a basic callback event system
+* Investigate implementation and use of CVars in quake-based game engines; would it be beneficial to use a similar system?
 
 ## Incomplete tasks:
 * OPTIMISATION: Benchmark std::string. Would it be best to use another string class implementation?
