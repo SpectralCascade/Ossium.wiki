@@ -11,7 +11,7 @@
 * Implement CSV spreadsheet import/export
 * Create basic localisation system for strings and OSS_Text (explore Unicode support), probably using CSV files
 
-### Backlog:
+## Backlog:
 * Write up initial documentation for engine
 * OPTIMISATION (investigation): Benchmark std::string. Would it be best to use another string class implementation?
 * OPTIMISATION: Refactor tree.h to perform hashed string comparisons (maybe CRC-32?), and use iteration instead of recursion
@@ -21,7 +21,7 @@
 * Improve the Text class by implementing multi-line (text wrapping) support as well as Right-To-Left text support
 * Memory managers - stack and heap preallocation, etc.
 
-## Completed tasks:
+### Completed tasks:
 * Replace OSS_Timer and OSS_TimeLine - either combine functionality of the two or place in a single file
 * Remove all 'OSS_' prefixes and implement namespace ossium {} instead
 * Create a renderer class supporting rendering layers and culling
