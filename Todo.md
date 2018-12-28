@@ -1,4 +1,5 @@
 ## In-progress tasks
+* Implement a game event broadcasting/messaging system
 * Create unit tests for all modules
 * Implement a basic callback event system
 * Investigate implementation and use of CVars in quake-based game engines; would it be beneficial to use a similar system?
