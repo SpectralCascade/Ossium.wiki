@@ -21,6 +21,8 @@
 * Improve the Text class by implementing multi-line (text wrapping) support as well as Right-To-Left text support
 * Memory managers - stack and heap preallocation, etc.
 
+***
+
 ### Completed tasks:
 * Replace OSS_Timer and OSS_TimeLine - either combine functionality of the two or place in a single file
 * Remove all 'OSS_' prefixes and implement namespace ossium {} instead
