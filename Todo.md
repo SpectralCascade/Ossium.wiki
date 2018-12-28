@@ -3,8 +3,6 @@
 * Implement a basic callback event system
 * Investigate implementation and use of CVars in quake-based game engines; would it be beneficial to use a similar system?
 
-***
-
 ## Main focus:
 * Refactor serialisation
 * Implement a data-driven GameEntity system (with spawners and schemas)
