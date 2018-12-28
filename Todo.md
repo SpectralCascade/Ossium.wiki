@@ -3,6 +3,8 @@
 * Implement a basic callback event system
 * Investigate implementation and use of CVars in quake-based game engines; would it be beneficial to use a similar system?
 
+***
+
 ## Main focus:
 * Refactor serialisation
 * Implement a data-driven GameEntity system (with spawners and schemas)
@@ -10,6 +12,8 @@
 * Implement a sound controller class for music and SFX
 * Implement CSV spreadsheet import/export
 * Create basic localisation system for strings and OSS_Text (explore Unicode support), probably using CSV files
+
+***
 
 ## Backlog:
 * Write up initial documentation for engine
