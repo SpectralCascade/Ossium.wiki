@@ -3,8 +3,6 @@
 * Implement game events generator
 * Implement a game event broadcasting/messaging system
 * Create unit tests for all modules
-* Implement a basic callback event system
-* Investigate implementation and use of CVars in quake-based game engines; would it be beneficial to use a similar system?
 
 ## Main focus:
 * Refactor serialisation
@@ -24,6 +22,8 @@
 * Create some simple random utility classes/functions
 * Improve the Text class by implementing multi-line (text wrapping) support as well as Right-To-Left text support
 * Memory managers - stack and heap preallocation, etc.
+* Implement a basic callback event system
+* Investigate implementation and use of CVars in quake-based game engines; would it be beneficial to use a similar system?
 
 ***
 
