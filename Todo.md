@@ -1,4 +1,6 @@
 ## In-progress tasks
+* Implement CSV spreadsheet import/export
+* Implement game events generator
 * Implement a game event broadcasting/messaging system
 * Create unit tests for all modules
 * Implement a basic callback event system
@@ -9,7 +11,6 @@
 * Implement a data-driven GameEntity system (with spawners and schemas)
 * Implement control mapping and player I/O interface
 * Implement a sound controller class for music and SFX
-* Implement CSV spreadsheet import/export
 * Create basic localisation system for strings and OSS_Text (explore Unicode support), probably using CSV files
 
 ***
