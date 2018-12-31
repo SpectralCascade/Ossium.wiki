@@ -1,5 +1,4 @@
 ## In-progress tasks
-* Implement CSV spreadsheet import/export
 * Implement game events generator
 * Create unit tests for all modules
 
@@ -35,3 +34,4 @@
 * Texture atlas import and export
 * Implement basic ECS
 * Implement a game event broadcasting/messaging system
+* Implement CSV spreadsheet import/export
