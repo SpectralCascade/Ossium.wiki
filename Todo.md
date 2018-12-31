@@ -1,18 +1,17 @@
 ## In-progress tasks
-* Implement game events generator
 * Create unit tests for all modules
 
 ## Main focus:
+* Implement a sound controller class for music and SFX
 * Refactor serialisation
 * Implement a data-driven GameEntity system (with spawners and schemas)
 * Implement control mapping and player I/O interface
-* Implement a sound controller class for music and SFX
-* Create basic localisation system for strings and OSS_Text (explore Unicode support), probably using CSV files
 
 ***
 
 ## Backlog:
 * Write up initial documentation for engine
+* Create basic localisation system for strings and OSS_Text (explore Unicode support), probably using CSV files
 * OPTIMISATION (investigation): Benchmark std::string. Would it be best to use another string class implementation?
 * OPTIMISATION: Refactor tree.h to perform hashed string comparisons (maybe CRC-32?), and use iteration instead of recursion
 * OPTIMISATION: Basic string compression/hashing
@@ -22,6 +21,7 @@
 * Memory managers - stack and heap preallocation, etc.
 * Implement a basic callback event system
 * Investigate implementation and use of CVars in quake-based game engines; would it be beneficial to use a similar system?
+* Implement game events generator (maybe a GUI utility... or maybe not!)
 
 ***
 
