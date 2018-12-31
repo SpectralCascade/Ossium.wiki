@@ -1,4 +1,5 @@
 ## In-progress tasks
+* Implement game events generator (maybe a GUI utility... or maybe not! Pure CSV possible?)
 * Create unit tests for all modules
 
 ## Main focus:
@@ -21,7 +22,6 @@
 * Memory managers - stack and heap preallocation, etc.
 * Implement a basic callback event system
 * Investigate implementation and use of CVars in quake-based game engines; would it be beneficial to use a similar system?
-* Implement game events generator (maybe a GUI utility... or maybe not!)
 
 ***
 
