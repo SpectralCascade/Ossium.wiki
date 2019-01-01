@@ -1,4 +1,5 @@
 ## In-progress tasks
+* Configurable aspect ratio of the render viewport
 * Create unit tests for all modules
 
 ## Main focus:
