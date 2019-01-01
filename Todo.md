@@ -1,5 +1,4 @@
 ## In-progress tasks
-* Implement game events generator (maybe a GUI utility... or maybe not! Pure CSV possible?)
 * Create unit tests for all modules
 
 ## Main focus:
@@ -35,3 +34,4 @@
 * Implement basic ECS
 * Implement a game event broadcasting/messaging system
 * Implement CSV spreadsheet import/export
+* Implement game events generator (maybe a GUI utility... or maybe not! Pure CSV possible?) _note: I went with a pure CSV format, but I will likely make further changes_
