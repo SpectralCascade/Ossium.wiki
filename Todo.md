@@ -15,7 +15,7 @@
 * Create basic localisation system for strings and OSS_Text (explore Unicode support), probably using CSV files
 * OPTIMISATION (investigation): Benchmark std::string. Would it be best to use another string class implementation?
 * OPTIMISATION: Refactor tree.h to perform hashed string comparisons (maybe CRC-32?), and use iteration instead of recursion
-* OPTIMISATION: Basic string compression/hashing
+* OPTIMISATION: Basic string compression/hashing/interning
 * Refactor ECS (possibly use SFINAE for method detection? CRTP will not be possible, as it is not generic enough)
 * Create some simple random utility classes/functions
 * Improve the Text class by implementing multi-line (text wrapping) support as well as Right-To-Left text support
