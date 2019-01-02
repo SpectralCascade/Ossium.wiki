@@ -11,6 +11,7 @@
 
 ## Backlog:
 * Write up initial documentation for engine
+* Normalise naming conventions in terms of capitalisation (full camel case at all times, or what?)
 * Create basic localisation system for strings and OSS_Text (explore Unicode support), probably using CSV files
 * OPTIMISATION (investigation): Benchmark std::string. Would it be best to use another string class implementation?
 * OPTIMISATION: Refactor tree.h to perform hashed string comparisons (maybe CRC-32?), and use iteration instead of recursion
