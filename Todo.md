@@ -4,6 +4,7 @@
 
 ## Main focus:
 * Implement control mapping and player I/O interface
+* Implement missing intersection tests
 * Refactor serialisation
 * Implement a data-driven GameEntity system (with spawners and schemas)
 * Write up initial documentation for engine
