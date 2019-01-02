@@ -1,16 +1,16 @@
 ## In-progress tasks
+* Implement a sound controller class for music and SFX
 * Create unit tests for all modules
 
 ## Main focus:
-* Implement a sound controller class for music and SFX
+* Implement control mapping and player I/O interface
 * Refactor serialisation
 * Implement a data-driven GameEntity system (with spawners and schemas)
-* Implement control mapping and player I/O interface
+* Write up initial documentation for engine
 
 ***
 
 ## Backlog:
-* Write up initial documentation for engine
 * Normalise naming conventions in terms of capitalisation (full camel case at all times, or what?)
 * Create basic localisation system for strings and OSS_Text (explore Unicode support), probably using CSV files
 * OPTIMISATION (investigation): Benchmark std::string. Would it be best to use another string class implementation?
