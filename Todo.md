@@ -1,4 +1,5 @@
 ## In-progress tasks
+* Replace C++17 code with my own C++11 implementation (this holds for the events system as only that uses C++17 at present - specifically the Variant class)
 * Implement a sound controller class for music and SFX
 * Create unit tests for all modules
 
