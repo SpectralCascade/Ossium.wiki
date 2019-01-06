@@ -1,12 +1,11 @@
 ## In-progress tasks
-* Replace C++17 code with my own C++11 implementation (this holds for the events system as only that uses C++17 at present - specifically the Variant class)
+* Refactor serialisation
 * Implement a sound controller class for music and SFX
 * Create unit tests for all modules
 
 ## Main focus:
 * Implement control mapping and player I/O interface
 * Implement missing intersection tests
-* Refactor serialisation
 * Implement a data-driven GameEntity system (with spawners and schemas)
 * Write up initial documentation for engine
 
