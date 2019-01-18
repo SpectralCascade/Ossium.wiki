@@ -4,6 +4,7 @@
 * Create unit tests for all modules
 
 ## Main focus:
+* Memory managers - stack and heap preallocation, etc.
 * Implement control mapping and player I/O interface
 * Implement missing intersection tests
 * Implement a data-driven GameEntity system (with spawners and schemas)
@@ -20,7 +21,6 @@
 * Refactor ECS (possibly use SFINAE for method detection? CRTP will not be possible, as it is not generic enough)
 * Create some simple random utility classes/functions
 * Improve the Text class by implementing multi-line (text wrapping) support as well as Right-To-Left text support
-* Memory managers - stack and heap preallocation, etc.
 * Implement a basic callback event system
 * Investigate implementation and use of CVars in quake-based game engines; would it be beneficial to use a similar system?
 
