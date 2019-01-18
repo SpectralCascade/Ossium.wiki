@@ -4,7 +4,7 @@
 * Create unit tests for all modules
 
 ## Main focus:
-* Memory managers - stack and heap preallocation, etc.
+* Memory manager - pool allocation
 * Implement control mapping and player I/O interface
 * Implement missing intersection tests
 * Implement a data-driven GameEntity system (with spawners and schemas)
