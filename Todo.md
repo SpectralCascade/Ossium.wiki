@@ -4,7 +4,6 @@
 * Create unit tests for all modules
 
 ## Main focus:
-* Memory manager - pool allocation
 * Implement control mapping and player I/O interface
 * Implement missing intersection tests
 * Implement a data-driven GameEntity system (with spawners and schemas)
@@ -15,6 +14,7 @@
 ## Backlog:
 * Normalise naming conventions in terms of capitalisation (full camel case at all times, or what?)
 * Create basic localisation system for strings and OSS_Text (explore Unicode support), probably using CSV files
+* OPTIMISATION: Memory manager - pool allocation
 * OPTIMISATION (investigation): Benchmark std::string. Would it be best to use another string class implementation?
 * OPTIMISATION: Refactor tree.h to perform hashed string comparisons (maybe CRC-32?), and use iteration instead of recursion
 * OPTIMISATION: Basic string compression/hashing/interning
