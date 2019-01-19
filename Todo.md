@@ -1,13 +1,13 @@
 ## In-progress tasks
-* Refactor serialisation
+* Implement control mapping and player I/O interface
 * Implement a sound controller class for music and SFX
 * Create unit tests for all modules
 
 ## Main focus:
-* Implement control mapping and player I/O interface
 * Implement missing intersection tests
 * Implement a data-driven GameEntity system (with spawners and schemas)
 * Write up initial documentation for engine
+* Refactor serialisation
 
 ***
 
