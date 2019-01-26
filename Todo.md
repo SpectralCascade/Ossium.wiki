@@ -1,5 +1,4 @@
 ## In-progress tasks
-* Implement control mapping and player I/O interface
 * Implement a sound controller class for music and SFX
 * Create unit tests for all modules
 
@@ -38,3 +37,4 @@
 * Implement CSV spreadsheet import/export
 * Implement game events generator (maybe a GUI utility... or maybe not! Pure CSV possible?) _note: I went with a pure CSV format, but I will likely make further changes_
 * Configurable aspect ratio of the render viewport
+* Implement control mapping and player I/O interface
