@@ -1,1 +1,1 @@
-(c) Tim Lane
+© Tim Lane
