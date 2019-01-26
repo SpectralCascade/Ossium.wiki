@@ -1,6 +1,5 @@
 ## In-progress tasks
 * Implement a sound controller class for music and SFX
-* Create unit tests for all modules
 
 ## Main focus:
 * Implement missing intersection tests
@@ -24,6 +23,9 @@
 * Investigate implementation and use of CVars in quake-based game engines; would it be beneficial to use a similar system?
 
 ***
+
+## Continuous-Tasks
+* Create unit tests for all modules
 
 ### Completed tasks:
 * Replace OSS_Timer and OSS_TimeLine - either combine functionality of the two or place in a single file
