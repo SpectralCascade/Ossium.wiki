@@ -1,5 +1,5 @@
 ## In-progress tasks
-* Investigate audio streaming with pure SDL as SDL_mixer only supports a single music channel, and smooth crossfades without intensive memory consumption would be nice :)
+* Investigate audio streaming with pure SDL as SDL_mixer only supports a single music channel, and smooth crossfades without intensive memory consumption would be nice.
 * Implement a sound controller class for music and SFX
 
 ## Main focus:
