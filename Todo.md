@@ -1,5 +1,4 @@
 ## In-progress tasks
-* Investigate audio streaming with pure SDL as SDL_mixer only supports a single music channel, and smooth crossfades without intensive memory consumption would be nice.
 * Implement a sound controller class for music and SFX
 
 ## Main focus:
@@ -43,3 +42,5 @@
 * Implement game events generator (maybe a GUI utility... or maybe not! Pure CSV possible?) _note: I went with a pure CSV format, but I will likely make further changes_
 * Configurable aspect ratio of the render viewport
 * Implement control mapping and player I/O interface
+* Investigate audio streaming with pure SDL as SDL_mixer only supports a single music channel, and smooth crossfades without intensive memory consumption would be nice.
+_Note: I will continue to use SDL_mixer due it's simplicity; true dynamic crossfading will require loading of music into memory rather than streaming however._
