@@ -22,6 +22,7 @@
 * Implement a basic callback event system
 * Investigate implementation and use of CVars in quake-based game engines; would it be beneficial to use a similar system?
 * Create an SDK application interfacing with Ossium
+* Modify the audio system to support linear volume levels in addition to dB and the current normalised logarithmic scale
 
 ***
 
