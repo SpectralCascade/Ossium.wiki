@@ -1,5 +1,4 @@
 ## In-progress tasks
-* Refactor ECS to support multiple instances
 * Implement missing intersection tests
 
 ## Main focus:
@@ -47,3 +46,4 @@
 * Investigate audio streaming with pure SDL as SDL_mixer only supports a single music channel, and smooth crossfades without intensive memory consumption would be nice.
 _Note: I will continue to use SDL_mixer due it's simplicity; true dynamic crossfading will require loading of music into memory rather than streaming however._
 * Implement a sound controller class for music and SFX
+* Refactor ECS to support multiple instances
