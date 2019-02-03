@@ -1,9 +1,10 @@
 ## In-progress tasks
-* Implement a sound controller class for music and SFX
+* Refactor ECS to support multiple instances
+* Implement missing intersection tests
 
 ## Main focus:
-* Implement missing intersection tests
 * Implement a data-driven GameEntity system (with spawners and schemas)
+* Create some graphical and UI components
 * Write up initial documentation for engine
 * Refactor serialisation
 
@@ -21,6 +22,7 @@
 * Improve the Text class by implementing multi-line (text wrapping) support as well as Right-To-Left text support
 * Implement a basic callback event system
 * Investigate implementation and use of CVars in quake-based game engines; would it be beneficial to use a similar system?
+* Create an SDK application interfacing with Ossium
 
 ***
 
@@ -44,3 +46,4 @@
 * Implement control mapping and player I/O interface
 * Investigate audio streaming with pure SDL as SDL_mixer only supports a single music channel, and smooth crossfades without intensive memory consumption would be nice.
 _Note: I will continue to use SDL_mixer due it's simplicity; true dynamic crossfading will require loading of music into memory rather than streaming however._
+* Implement a sound controller class for music and SFX
