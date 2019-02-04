@@ -2,12 +2,12 @@
 * Normalise naming conventions in terms of capitalisation (full camel case at all times, or what?)
 * Use more namespaces!
 * Write up initial documentation for engine
-* Implement missing intersection tests
 
 ## Main focus:
 * Implement a data-driven GameEntity system (with spawners and schemas)
 * Create some graphical and UI components
 * Refactor serialisation
+* Implement missing intersection tests
 
 ***
 
