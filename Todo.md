@@ -1,5 +1,5 @@
 ## In-progress tasks
-* Normalise naming conventions in terms of capitalisation (full camel case at all times, or what?)
+* Normalise naming conventions in terms of capitalisation (PascalCase for classes and methods, camelCase for members and variables).
 * Use more namespaces!
 * Write up initial documentation for engine
 
