@@ -1,5 +1,6 @@
 ## In-progress tasks
 * General code cleanup/review
+* Mix-in class for rendered classes
 * Normalise naming conventions in terms of capitalisation (PascalCase for classes and methods, camelCase for members and variables).
 * Use more namespaces!
 * Write up initial documentation for engine
