@@ -1,4 +1,5 @@
 ## In-progress tasks
+* Normalise naming conventions in terms of capitalisation (full camel case at all times, or what?)
 * Use more namespaces!
 * Write up initial documentation for engine
 * Implement missing intersection tests
@@ -11,7 +12,6 @@
 ***
 
 ## Backlog:
-* Normalise naming conventions in terms of capitalisation (full camel case at all times, or what?)
 * Create basic localisation system for strings and OSS_Text (explore Unicode support), probably using CSV files
 * OPTIMISATION: Memory manager - pool allocation
 * OPTIMISATION (investigation): Benchmark std::string. Would it be best to use another string class implementation?
