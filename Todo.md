@@ -1,4 +1,5 @@
 ## In-progress tasks
+* Use more namespaces!
 * Write up initial documentation for engine
 * Implement missing intersection tests
 
