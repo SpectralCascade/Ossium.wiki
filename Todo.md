@@ -1,10 +1,10 @@
 ## In-progress tasks
+* Write up initial documentation for engine
 * Implement missing intersection tests
 
 ## Main focus:
 * Implement a data-driven GameEntity system (with spawners and schemas)
 * Create some graphical and UI components
-* Write up initial documentation for engine
 * Refactor serialisation
 
 ***
