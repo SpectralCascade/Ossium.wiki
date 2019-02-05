@@ -4,9 +4,9 @@
 * General code cleanup/review
 * Normalise naming conventions in terms of capitalisation (PascalCase for classes and methods, camelCase for members and variables).
 * Use more namespaces!
-* Write up initial documentation for engine
 
 ## Main focus:
+* Write up initial documentation for engine
 * Implement a data-driven GameEntity system (with spawners and schemas)
 * Create some graphical and UI components
 * Refactor serialisation
