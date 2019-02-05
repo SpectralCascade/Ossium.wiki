@@ -1,5 +1,6 @@
 ## In-progress tasks
 * Completely refactor the Renderer (and graphics classes such as Texture and Text). Possibly create a mix-in class for graphics classes (maybe?)
+* Refactor event system (ideally use something similar to the input system, with custom event handlers and event structures; this would be pretty optimal and easier to work with in code. Potentially generate event structs from CSV file or something)
 * General code cleanup/review
 * Normalise naming conventions in terms of capitalisation (PascalCase for classes and methods, camelCase for members and variables).
 * Use more namespaces!
