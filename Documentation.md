@@ -1,1 +1,1 @@
-### **Note:** Documentation has not been created _yet_. However, rest assured it is on it's way and will probably have it's own dedicated section at [ossiumengine.net](ossiumengine.net) when I do get round to producing it.
+### **Note:** Documentation has not been created _yet_. However, rest assured it is on it's way and will probably have it's own dedicated section at [ossiumengine.net](www.ossiumengine.net) when I do get round to producing it.
