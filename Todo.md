@@ -1,7 +1,6 @@
 ## In-progress tasks
-* Completely refactor the Renderer
+* Completely refactor the Renderer (and graphics classes such as Texture and Text). Possibly create a mix-in class for graphics classes (maybe?)
 * General code cleanup/review
-* Mix-in class for rendered classes (maybe?)
 * Normalise naming conventions in terms of capitalisation (PascalCase for classes and methods, camelCase for members and variables).
 * Use more namespaces!
 * Write up initial documentation for engine
