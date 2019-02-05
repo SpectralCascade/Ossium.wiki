@@ -1,4 +1,5 @@
 ## In-progress tasks
+* Completely refactor the Renderer
 * General code cleanup/review
 * Mix-in class for rendered classes (maybe?)
 * Normalise naming conventions in terms of capitalisation (PascalCase for classes and methods, camelCase for members and variables).
