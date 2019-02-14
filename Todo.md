@@ -6,6 +6,7 @@
 * Use more namespaces!
 
 ## Main focus:
+* Refactor: Service locator?
 * Write up initial documentation for engine
 * Implement a data-driven GameEntity system (with spawners and schemas)
 * Create some graphical and UI components
