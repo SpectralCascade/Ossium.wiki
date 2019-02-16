@@ -7,7 +7,6 @@
 
 ## Main focus:
 * Feature: Flat 2D texture mapping to any polygon
-* Refactor: Service locator?
 * Write up initial documentation for engine
 * Implement a data-driven GameEntity system (with spawners and schemas)
 * Create some graphical and UI components
@@ -17,6 +16,7 @@
 ***
 
 ## Backlog:
+* Refactor: Service locator?
 * Create basic localisation system for strings and OSS_Text (explore Unicode support), probably using CSV files
 * OPTIMISATION: Memory manager - pool allocation
 * OPTIMISATION (investigation): Benchmark std::string. Would it be best to use another string class implementation?
