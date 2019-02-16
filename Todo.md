@@ -6,6 +6,7 @@
 * Use more namespaces!
 
 ## Main focus:
+* Feature: Flat 2D texture mapping to any polygon
 * Refactor: Service locator?
 * Write up initial documentation for engine
 * Implement a data-driven GameEntity system (with spawners and schemas)
