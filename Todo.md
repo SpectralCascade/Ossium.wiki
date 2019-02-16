@@ -3,6 +3,7 @@
 * Major Refactor: Renderer and all graphic classes (Texture, StateSprite, TexturePack, Primitives etc.)
 * Refactor event system (ideally use something similar to the input system, with custom event handlers and event structures; this would be pretty optimal and easier to work with in code. Potentially generate event structs from CSV file or something)
 * Normalise naming conventions in terms of capitalisation (PascalCase for classes and methods, camelCase for members and variables).
+* Replace pointers with const references where appropriate, e.g. Render() methods that require a Renderer instance
 * Use more namespaces!
 
 ## Main focus:
