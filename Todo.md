@@ -1,12 +1,11 @@
 ## In-progress tasks
 * General code cleanup/review
 * Major Refactor: Renderer and all graphic classes (Texture, StateSprite, TexturePack, Primitives etc.)
-* Refactor event system (ideally use something similar to the input system, with custom event handlers and event structures; this would be pretty optimal and easier to work with in code. Potentially generate event structs from CSV file or something)
-* Normalise naming conventions in terms of capitalisation (PascalCase for classes and methods, camelCase for members and variables).
-* Replace pointers with const references where appropriate, e.g. Render() methods that require a Renderer instance
-* Use more namespaces!
 
 ## Main focus:
+* Replace pointers with const references where appropriate, e.g. Render() methods that require a Renderer instance
+* Normalise naming conventions in terms of capitalisation (PascalCase for classes and methods, camelCase for members and variables).
+* Use more namespaces!
 * Feature: Flat 2D texture mapping to any polygon
 * Write up initial documentation for engine
 * Implement a data-driven GameEntity system (with spawners and schemas)
@@ -17,6 +16,7 @@
 ***
 
 ## Backlog:
+* Refactor event system (ideally use something similar to the input system, with custom event handlers and event structures; this would be pretty optimal and easier to work with in code. Potentially generate event structs from CSV file or something)
 * Refactor: Service locator?
 * Create basic localisation system for strings and OSS_Text (explore Unicode support), probably using CSV files
 * OPTIMISATION: Memory manager - pool allocation
