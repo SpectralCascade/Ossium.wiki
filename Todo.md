@@ -1,6 +1,6 @@
 ## In-progress tasks
 * General code cleanup/review
-* Major Refactor: Renderer and all graphic classes (Texture, StateSprite, TexturePack, Primitives etc.)
+* Major Refactor: Renderer and all graphic classes (Texture, StateSprite, TexturePack, Primitives etc.). I'd advise myself to use a similar pattern to that which I used for the ECS and Input systems perhaps, unless there is a better way of allowing expansion.
 
 ## Main focus:
 * Replace pointers with const references where appropriate, e.g. Render() methods that require a Renderer instance
