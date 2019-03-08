@@ -1,12 +1,7 @@
 ## In-progress tasks
 * General code cleanup/review
-* Basic animation system (timeline, state transitions?)
 
 ## Main focus:
-* Replace pointers with const references where appropriate, e.g. Render() methods that require a Renderer instance
-* Normalise naming conventions in terms of capitalisation (PascalCase for classes and methods, camelCase for members and variables).
-* Use more namespaces!
-* Write up initial documentation for engine
 * Implement a data-driven GameEntity system (with spawners and schemas)
 * Create some graphical and UI components
 * Refactor serialisation
@@ -30,11 +25,15 @@
 * Investigate implementation and use of CVars in quake-based game engines; would it be beneficial to use a similar system?
 * Create an SDK application interfacing with Ossium
 * Modify the audio system to support linear volume and dB levels in addition to the current normalised logarithmic scale
+* Normalise naming conventions in terms of capitalisation (PascalCase for classes and methods, camelCase for members and variables).
+* Write up initial documentation for engine (note: to be done for the 1.0 release)
 
 ***
 
 ## Continuous-Tasks
 * Create unit tests for all modules
+* Use more namespaces!
+* Replace pointers with const references where appropriate, e.g. Render() methods that require a Renderer instance
 
 ***
 
@@ -56,3 +55,4 @@ _Note: I will continue to use SDL_mixer due it's simplicity; true dynamic crossf
 * Implement a sound controller class for music and SFX
 * Refactor ECS to support multiple instances
 * Major Refactor: Renderer and all graphic classes (Texture, StateSprite, TexturePack, Primitives etc.). I'd advise myself to use a similar pattern to that which I used for the ECS and Input systems perhaps, unless there is a better way of allowing expansion. _note: I went with a pure virtual method to keep things simple but flexible_
+* Basic animation system (timeline, state transitions?)
