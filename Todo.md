@@ -16,10 +16,6 @@
 * Refactor event system (ideally use something similar to the input system, with custom event handlers and event structures; this would be pretty optimal and easier to work with in code. Potentially generate event structs from CSV file or something)
 * Refactor: Service locator?
 * Create basic localisation system for strings and OSS_Text (explore Unicode support), probably using CSV files
-* OPTIMISATION: Memory manager - pool allocation
-* OPTIMISATION (investigation): Benchmark std::string. Would it be best to use another string class implementation?
-* OPTIMISATION: Refactor tree.h to perform hashed string comparisons (maybe CRC-32?), and use iteration instead of recursion
-* OPTIMISATION: Basic string compression/hashing/interning
 * Refactor ECS (possibly use SFINAE for method detection? CRTP will not be possible, as it is not generic enough)
 * Create some simple random utility classes/functions
 * Improve the Text class by implementing multi-line (text wrapping) support as well as Right-To-Left text support
@@ -29,6 +25,11 @@
 * Modify the audio system to support linear volume and dB levels in addition to the current normalised logarithmic scale
 * Normalise naming conventions in terms of capitalisation (PascalCase for classes and methods, camelCase for members and variables).
 * Write up initial documentation for engine (note: to be done for the 1.0 release)
+
+***
+## Optimisations
+* Memory manager - pool allocation
+* Basic string compression/hashing/interning + follow up refactor where string ids are used
 
 ***
 
