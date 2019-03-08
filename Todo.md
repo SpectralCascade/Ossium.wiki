@@ -11,6 +11,7 @@
 
 ## Backlog:
 * Feature: Flat 2D texture mapping to any polygon
+* Feature: Bezier-curve based tweening system
 * Refactor event system (ideally use something similar to the input system, with custom event handlers and event structures; this would be pretty optimal and easier to work with in code. Potentially generate event structs from CSV file or something)
 * Refactor: Service locator?
 * Create basic localisation system for strings and OSS_Text (explore Unicode support), probably using CSV files
