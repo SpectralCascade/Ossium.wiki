@@ -1,4 +1,5 @@
 ## In-progress tasks
+* Refactor the input system to allow definition of methods that can be used as actions, rather than plain old functions.
 * General code cleanup/review
 
 ## Main focus:
