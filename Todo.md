@@ -7,6 +7,7 @@
 * Create some graphical and UI components
 * Refactor serialisation
 * Implement missing intersection tests
+* Memory manager with pool allocation; although technically an optimisation, I love the idea of seeing _exactly_ how much memory everything is using because that's pretty rad.
 
 ***
 
@@ -29,7 +30,6 @@
 
 ***
 ## Optimisations
-* Memory manager - pool allocation
 * Basic string compression/hashing/interning + follow up refactor where string ids are used
 
 ***
