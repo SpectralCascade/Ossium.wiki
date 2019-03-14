@@ -1,5 +1,4 @@
 ## In-progress tasks
-* Refactor the input system to allow definition of methods that can be used as actions, rather than plain old functions.
 * General code cleanup/review
 
 ## Main focus:
@@ -60,3 +59,4 @@ _Note: I will continue to use SDL_mixer due it's simplicity; true dynamic crossf
 * Refactor ECS to support multiple instances
 * Major Refactor: Renderer and all graphic classes (Texture, StateSprite, TexturePack, Primitives etc.). I'd advise myself to use a similar pattern to that which I used for the ECS and Input systems perhaps, unless there is a better way of allowing expansion. _note: I went with a pure virtual method to keep things simple but flexible_
 * Basic animation system (timeline, state transitions?)
+* Refactor the input system to allow definition of methods that can be used as actions, rather than plain old functions.
