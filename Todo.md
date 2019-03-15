@@ -41,7 +41,7 @@
 
 ***
 
-### Completed tasks (18):
+### Completed tasks (19):
 * Replace OSS_Timer and OSS_TimeLine - either combine functionality of the two or place in a single file
 * Remove all 'OSS_' prefixes and implement namespace ossium {} instead
 * Create a renderer class supporting rendering layers and culling
@@ -61,4 +61,4 @@ _Note: I will continue to use SDL_mixer due it's simplicity; true dynamic crossf
 * Major Refactor: Renderer and all graphic classes (Texture, StateSprite, TexturePack, Primitives etc.). I'd advise myself to use a similar pattern to that which I used for the ECS and Input systems perhaps, unless there is a better way of allowing expansion. _note: I went with a pure virtual method to keep things simple but flexible_
 * Basic animation system (timeline, state transitions?)
 * Refactor the input system to allow definition of methods that can be used as actions, rather than plain old functions.
-* Normalise naming conventions in terms of capitalisation (PascalCase for classes and methods, camelCase for members and variables). _note: exceptions include CircularBuffer, Tree, and some functions declared in basics.h.
+* Normalise naming conventions in terms of capitalisation (PascalCase for classes and methods, camelCase for members and variables). _note: exceptions include CircularBuffer, Tree, and some functions declared in basics.h._
