@@ -1,6 +1,6 @@
-## In-progress tasks (3)
-* Refactor serialisation
+## In-progress tasks (2)
 * Create some graphical and UI components
+* Normalise naming conventions in terms of capitalisation (PascalCase for classes and methods, camelCase for members and variables).
 * General code cleanup/review
 
 ## Main focus (4)
@@ -11,7 +11,7 @@
 
 ***
 
-## Backlog (16)
+## Backlog (17)
 * Composite animations/animator clips; animations consisting of multiple individual animations.
 * Feature: Flat 2D texture mapping to any polygon
 * Feature: Bezier-curve based tweening system
@@ -25,7 +25,7 @@
 * Investigate implementation and use of CVars in quake-based game engines; would it be beneficial to use a similar system?
 * Create an SDK application interfacing with Ossium
 * Modify the audio system to support linear volume and dB levels in addition to the current normalised logarithmic scale
-* Normalise naming conventions in terms of capitalisation (PascalCase for classes and methods, camelCase for members and variables).
+* Refactor serialisation
 * Input system: 'analog' states (e.g. gamepad joystick axis values).
 * Write up initial documentation for engine (note: to be done for the 1.0 release)
 
