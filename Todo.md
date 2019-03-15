@@ -1,12 +1,12 @@
 ## In-progress tasks
-* Debug drawing of primitives (this in addition to the current Draw() methods); requires some sort of caching system so they are always drawn on top.
+* Refactor serialisation
+* Create some graphical and UI components
 * General code cleanup/review
 
 ## Main focus:
 * Implement missing intersection tests (basic collision detection)
 * Implement a data-driven GameEntity system (with spawners and schemas)
-* Create some graphical and UI components
-* Refactor serialisation
+* Debug drawing of primitives (this in addition to the current Draw() methods); requires some sort of caching system so they are always drawn on top.
 * Memory manager with pool allocation; although technically an optimisation, I love the idea of seeing _exactly_ how much memory everything is using because that's pretty rad.
 
 ***
