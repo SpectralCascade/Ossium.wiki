@@ -3,7 +3,7 @@
 * Create some graphical and UI components
 * General code cleanup/review
 
-## Main focus (4):
+## Main focus (4)
 * Implement missing intersection tests (basic collision detection)
 * Implement a data-driven GameEntity system (with spawners and schemas)
 * Debug drawing of primitives (this in addition to the current Draw() methods); requires some sort of caching system so they are always drawn on top.
@@ -11,7 +11,7 @@
 
 ***
 
-## Backlog (16):
+## Backlog (16)
 * Composite animations/animator clips; animations consisting of multiple individual animations.
 * Feature: Flat 2D texture mapping to any polygon
 * Feature: Bezier-curve based tweening system
