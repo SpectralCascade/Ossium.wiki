@@ -1,9 +1,9 @@
-## In-progress tasks
+## In-progress tasks (3)
 * Refactor serialisation
 * Create some graphical and UI components
 * General code cleanup/review
 
-## Main focus:
+## Main focus (4):
 * Implement missing intersection tests (basic collision detection)
 * Implement a data-driven GameEntity system (with spawners and schemas)
 * Debug drawing of primitives (this in addition to the current Draw() methods); requires some sort of caching system so they are always drawn on top.
@@ -11,7 +11,7 @@
 
 ***
 
-## Backlog:
+## Backlog (16):
 * Composite animations/animator clips; animations consisting of multiple individual animations.
 * Feature: Flat 2D texture mapping to any polygon
 * Feature: Bezier-curve based tweening system
@@ -30,19 +30,19 @@
 * Write up initial documentation for engine (note: to be done for the 1.0 release)
 
 ***
-## Optimisations
+## Optimisations (1)
 * Basic string compression/hashing/interning + follow up refactor where string ids are used
 
 ***
 
-## Continuous-Tasks
+## Continuous-Tasks (3)
 * Create unit tests for all modules
 * Use more namespaces!
 * Replace pointers with const references where appropriate, e.g. Render() methods that require a Renderer instance
 
 ***
 
-### Completed tasks:
+### Completed tasks (18):
 * Replace OSS_Timer and OSS_TimeLine - either combine functionality of the two or place in a single file
 * Remove all 'OSS_' prefixes and implement namespace ossium {} instead
 * Create a renderer class supporting rendering layers and culling
