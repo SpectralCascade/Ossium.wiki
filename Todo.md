@@ -1,5 +1,6 @@
 ## In-progress tasks
 * Implement missing intersection tests (basic collision detection)
+* Debug drawing of primitives (this in addition to the current Draw() methods); requires some sort of caching system so they are always drawn on top.
 * General code cleanup/review
 
 ## Main focus:
