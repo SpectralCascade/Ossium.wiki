@@ -1,11 +1,11 @@
 ## In-progress tasks
+* Implement missing intersection tests (basic collision detection)
 * General code cleanup/review
 
 ## Main focus:
 * Implement a data-driven GameEntity system (with spawners and schemas)
 * Create some graphical and UI components
 * Refactor serialisation
-* Implement missing intersection tests
 * Memory manager with pool allocation; although technically an optimisation, I love the idea of seeing _exactly_ how much memory everything is using because that's pretty rad.
 
 ***
