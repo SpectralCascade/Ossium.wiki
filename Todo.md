@@ -1,4 +1,4 @@
-## In-progress tasks (2)
+## In-progress tasks (3)
 * Create some graphical and UI components
 * Normalise naming conventions in terms of capitalisation (PascalCase for classes and methods, camelCase for members and variables).
 * General code cleanup/review
@@ -11,7 +11,7 @@
 
 ***
 
-## Backlog (17)
+## Backlog (16)
 * Composite animations/animator clips; animations consisting of multiple individual animations.
 * Feature: Flat 2D texture mapping to any polygon
 * Feature: Bezier-curve based tweening system
