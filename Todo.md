@@ -1,4 +1,5 @@
 ## In-progress tasks (2)
+* Create a functor class for implementing generic callbacks
 * Create some graphical and UI components
 * General code cleanup/review
 
