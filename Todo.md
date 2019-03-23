@@ -1,11 +1,11 @@
-## In-progress tasks (3)
+## In-progress tasks (4)
 * Move aspect ratio / viewport code over to Renderer, rather than handling it in Window!
+* Implement a data-driven GameEntity system (with spawners and schemas). _note: I'm considering implementing a macro that stringifies class declarations which would then be parsed and compiled into a JSON schema when Ossium is initialised._
 * Create some graphical and UI components
 * General code cleanup/review
 
-## Main focus (4)
+## Main focus (3)
 * Implement missing intersection tests (basic collision detection)
-* Implement a data-driven GameEntity system (with spawners and schemas)
 * Debug drawing of primitives (this in addition to the current Draw() methods); requires some sort of caching system so they are always drawn on top.
 * Memory manager with pool allocation; although technically an optimisation, I love the idea of seeing _exactly_ how much memory everything is using because that's pretty rad.
 
