@@ -1,4 +1,5 @@
-## In-progress tasks (4)
+## In-progress tasks (5)
+* Basic string compression/hashing/interning + follow up refactor where string ids are used
 * Move aspect ratio / viewport code over to Renderer, rather than handling it in Window!
 * Implement a data-driven GameEntity system (with spawners and schemas). _note: I'm considering implementing a macro that stringifies class declarations which would then be parsed and compiled into a JSON schema when Ossium is initialised._
 * Create some graphical and UI components
@@ -30,8 +31,7 @@
 * Write up initial documentation for engine (note: to be done for the 1.0 release)
 
 ***
-## Optimisations (1)
-* Basic string compression/hashing/interning + follow up refactor where string ids are used
+## Optimisations (0)
 
 ***
 
