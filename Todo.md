@@ -11,7 +11,8 @@
 
 ***
 
-## Backlog (16)
+## Backlog (17)
+* Refactor event system to support schemas (in addition to the current variant system)
 * Composite animations/animator clips; animations consisting of multiple individual animations.
 * Feature: Flat 2D texture mapping to any polygon
 * Feature: Bezier-curve based tweening system
