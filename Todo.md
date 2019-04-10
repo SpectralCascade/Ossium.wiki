@@ -1,5 +1,4 @@
-## In-progress tasks (5)
-* Basic string compression/hashing/interning + follow up refactor where string ids are used
+## In-progress tasks (4)
 * Move aspect ratio / viewport code over to Renderer, rather than handling it in Window!
 * Implement a data-driven GameEntity system (with spawners and schemas). _note: I've gone with an in-class macro approach, although it is limited. A better approach might be to write code that writes code, but that goes against the bare-bones nature of Ossium as it'd require an external program to generate stuff so I'm avoiding that for the time being._
 * Create some graphical and UI components
@@ -42,7 +41,7 @@
 
 ***
 
-### Completed tasks (20):
+### Completed tasks (21):
 * Replace OSS_Timer and OSS_TimeLine - either combine functionality of the two or place in a single file
 * Remove all 'OSS_' prefixes and implement namespace ossium {} instead
 * Create a renderer class supporting rendering layers and culling
@@ -64,3 +63,4 @@ _Note: I will continue to use SDL_mixer due it's simplicity; true dynamic crossf
 * Refactor the input system to allow definition of methods that can be used as actions, rather than plain old functions.
 * Normalise naming conventions in terms of capitalisation (PascalCase for classes and methods, camelCase for members and variables). _note: exceptions include CircularBuffer, Tree, and some functions declared in basics.h._
 * Create a functor class for implementing generic callbacks
+* Basic string compression/hashing/interning + follow up refactor where string ids are used
