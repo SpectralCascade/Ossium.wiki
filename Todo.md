@@ -1,6 +1,6 @@
 ## In-progress tasks (4)
 * Move aspect ratio / viewport code over to Renderer, rather than handling it in Window!
-* Implement a data-driven GameEntity system (with spawners and schemas). _note: I've gone with an in-class macro approach, although it is limited. A better approach might be to write code that writes code, but that goes against the bare-bones nature of Ossium as it'd require an external program to generate stuff so I'm avoiding that for the time being._
+* Implement a data-driven GameEntity system (with spawners and schemas). _note: I've gone with a macro approach for schemas that seems to work pretty well. Perhaps at some point I can switch to templates, but for now this is fine._
 * Create some graphical and UI components
 * General code cleanup/review
 
