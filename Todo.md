@@ -1,34 +1,33 @@
-## In-progress tasks (4)
+## In-progress tasks (2)
 * Move aspect ratio / viewport code over to Renderer, rather than handling it in Window!
-* Implement a data-driven GameEntity system (with spawners and schemas). _note: I've gone with a macro approach for schemas that seems to work pretty well. Perhaps at some point I can switch to templates, but for now this is fine._
-* Create some graphical and UI components
-* General code cleanup/review
+* Implement a data-driven GameEntity system (with spawners and schemas). _note: I've gone with a macro approach for schemas that seems to work pretty well. Perhaps at some point I can switch to templates, but for now this is fine. WIP JSON serialisation_
 
-## Main focus (3)
+## Main focus (5)
 * Implement missing intersection tests (basic collision detection)
-* Debug drawing of primitives (this in addition to the current Draw() methods); requires some sort of caching system so they are always drawn on top.
-* Memory manager with pool allocation; although technically an optimisation, I love the idea of seeing _exactly_ how much memory everything is using because that's pretty rad.
+* Create basic localisation system for strings and OSS_Text (explore Unicode support), probably using CSV files
+* Input system: 'analog' states (e.g. gamepad joystick axis values).
+* Code cleanup/review
+* Write up initial documentation for engine (note: to be done for the 1.0 release)
 
 ***
 
-## Backlog (17)
+## Backlog (18)
+* Improve the Text class by implementing multi-line (text wrapping) support as well as Right-To-Left text support
 * Refactor event system to support schemas (in addition to the current variant system)
 * Composite animations/animator clips; animations consisting of multiple individual animations.
 * Feature: Flat 2D texture mapping to any polygon
 * Feature: Bezier-curve based tweening system
 * Refactor event system (ideally use something similar to the input system, with custom event handlers and event structures; this would be pretty optimal and easier to work with in code. Potentially generate event structs from CSV file or something)
 * Refactor: Service locator?
-* Create basic localisation system for strings and OSS_Text (explore Unicode support), probably using CSV files
 * Refactor ECS (possibly use SFINAE for method detection? CRTP will not be possible, as it is not generic enough)
 * Create some simple random utility classes/functions
-* Improve the Text class by implementing multi-line (text wrapping) support as well as Right-To-Left text support
-* Implement a basic callback event system
 * Investigate implementation and use of CVars in quake-based game engines; would it be beneficial to use a similar system?
 * Create an SDK application interfacing with Ossium
 * Modify the audio system to support linear volume and dB levels in addition to the current normalised logarithmic scale
 * Refactor serialisation
-* Input system: 'analog' states (e.g. gamepad joystick axis values).
-* Write up initial documentation for engine (note: to be done for the 1.0 release)
+* Memory manager with pool allocation; although technically an optimisation, I love the idea of seeing _exactly_ how much memory everything is using because that's pretty rad. _note: not important enough to do right now_
+* Debug drawing of primitives (this in addition to the current Draw() methods); requires some sort of caching system so they are always drawn on top.
+* Create some graphical and UI components
 
 ***
 ## Optimisations (0)
