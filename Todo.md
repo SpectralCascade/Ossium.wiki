@@ -1,4 +1,5 @@
 ## In-progress tasks (1)
+* Create some simple random utility classes/functions
 * Implement a data-driven GameEntity system (with spawners and schemas). _note: schemas are now implemented and can be serialised, though not all types can be serialised directly, most notably pointers which will need to be converted to an ID/handle type during serialisation out and then converted back to a valid pointer when a schema is serialised in again._
 
 ## Main focus (5)
@@ -19,7 +20,6 @@
 * Refactor event system (ideally use something similar to the input system, with custom event handlers and event structures; this would be pretty optimal and easier to work with in code. Potentially generate event structs from CSV file or something)
 * Refactor: Service locator?
 * Refactor ECS (possibly use SFINAE for method detection? CRTP will not be possible, as it is not generic enough)
-* Create some simple random utility classes/functions
 * Investigate implementation and use of CVars in quake-based game engines; would it be beneficial to use a similar system?
 * Create an SDK application interfacing with Ossium
 * Modify the audio system to support linear volume and dB levels in addition to the current normalised logarithmic scale
