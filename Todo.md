@@ -1,4 +1,4 @@
-## In-progress tasks (1)
+## In-progress tasks (2)
 * Create some simple random utility classes/functions
 * Implement a data-driven GameEntity system (with spawners and schemas). _note: schemas are now implemented and can be serialised, though not all types can be serialised directly, most notably pointers which will need to be converted to an ID/handle type during serialisation out and then converted back to a valid pointer when a schema is serialised in again._
 
@@ -11,7 +11,7 @@
 
 ***
 
-## Backlog (18)
+## Backlog (17)
 * Improve the Text class by implementing multi-line (text wrapping) support as well as Right-To-Left text support
 * Refactor event system to support schemas (in addition to the current variant system)
 * Composite animations/animator clips; animations consisting of multiple individual animations.
