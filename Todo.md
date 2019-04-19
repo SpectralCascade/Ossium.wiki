@@ -1,5 +1,4 @@
-## In-progress tasks (2)
-* Move aspect ratio / viewport code over to Renderer, rather than handling it in Window!
+## In-progress tasks (1)
 * Implement a data-driven GameEntity system (with spawners and schemas). _note: schemas are now implemented and can be serialised, though not all types can be serialised directly, most notably pointers which will need to be converted to an ID/handle type during serialisation out and then converted back to a valid pointer when a schema is serialised in again._
 
 ## Main focus (5)
@@ -41,7 +40,7 @@
 
 ***
 
-### Completed tasks (21):
+### Completed tasks (22):
 * Replace OSS_Timer and OSS_TimeLine - either combine functionality of the two or place in a single file
 * Remove all 'OSS_' prefixes and implement namespace ossium {} instead
 * Create a renderer class supporting rendering layers and culling
@@ -64,3 +63,4 @@ _Note: I will continue to use SDL_mixer due it's simplicity; true dynamic crossf
 * Normalise naming conventions in terms of capitalisation (PascalCase for classes and methods, camelCase for members and variables). _note: exceptions include CircularBuffer, Tree, and some functions declared in basics.h._
 * Create a functor class for implementing generic callbacks
 * Basic string compression/hashing/interning + follow up refactor where string ids are used
+* Move aspect ratio / viewport code over to Renderer, rather than handling it in Window!
