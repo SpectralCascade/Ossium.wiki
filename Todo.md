@@ -1,11 +1,11 @@
-## In-progress tasks (3)
-* Refactor the input system to make it easier to use
+## In-progress tasks (2)
 * Create some simple random utility classes/functions
 * Implement a data-driven GameEntity system (with spawners and schemas). _note: schemas are now implemented and can be serialised, though not all types can be serialised directly, most notably pointers which will need to be converted to an ID/handle type during serialisation out and then converted back to a valid pointer when a schema is serialised in again._
 
-## Main focus (5)
+## Main focus (6)
 * Implement missing intersection tests (basic collision detection)
 * Create basic localisation system for strings and OSS_Text (explore Unicode support), probably using CSV files
+* ~Refactor the input system to make it easier to use~ Add support for secondary/alternative bindings, chords etc.?
 * Input system: 'analog' states (e.g. gamepad joystick axis values).
 * Code cleanup/review
 * Write up initial documentation for engine (note: to be done for the 1.0 release)
