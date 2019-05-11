@@ -12,7 +12,7 @@
 
 ***
 
-## Backlog (17)
+## Backlog (18)
 * Improve the Text class by implementing multi-line (text wrapping) support as well as Right-To-Left text support
 * Refactor event system to support schemas (in addition to the current variant system)
 * Composite animations/animator clips; animations consisting of multiple individual animations.
@@ -28,6 +28,7 @@
 * Memory manager with pool allocation; although technically an optimisation, I love the idea of seeing _exactly_ how much memory everything is using because that's pretty rad. _note: not important enough to do right now_
 * Debug drawing of primitives (this in addition to the current Draw() methods); requires some sort of caching system so they are always drawn on top.
 * Create some graphical and UI components
+* Refactor: reduce the number of necessary macros in favor of templates where possible.
 
 ***
 ## Optimisations (0)
