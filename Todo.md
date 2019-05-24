@@ -1,4 +1,5 @@
-## In-progress tasks (1)
+## In-progress tasks (2)
+* Refactor the event system to make it nicer to use (perhaps add methods for getting values by their actual data type) and add JSON serialisation support.
 * Implement a data-driven GameEntity system (with spawners and schemas). _note: schemas are now implemented and can be serialised, though not all types can be serialised directly, most notably pointers which will need to be converted to an ID/handle type during serialisation out and then converted back to a valid pointer when a schema is serialised in again._
 
 ## Main focus (6)
@@ -11,26 +12,27 @@
 
 ***
 
-## Backlog (18)
+## Backlog (14)
 * Improve the Text class by implementing multi-line (text wrapping) support as well as Right-To-Left text support
-* Refactor event system to support schemas (in addition to the current variant system)
 * Composite animations/animator clips; animations consisting of multiple individual animations.
 * Feature: Flat 2D texture mapping to any polygon
 * Feature: Bezier-curve based tweening system
-* Refactor event system (ideally use something similar to the input system, with custom event handlers and event structures; this would be pretty optimal and easier to work with in code. Potentially generate event structs from CSV file or something)
 * Refactor: Service locator?
 * Refactor ECS (possibly use SFINAE for method detection? CRTP will not be possible, as it is not generic enough)
 * Investigate implementation and use of CVars in quake-based game engines; would it be beneficial to use a similar system?
-* Create an SDK application interfacing with Ossium
 * Modify the audio system to support linear volume and dB levels in addition to the current normalised logarithmic scale
-* Refactor serialisation
-* Memory manager with pool allocation; although technically an optimisation, I love the idea of seeing _exactly_ how much memory everything is using because that's pretty rad. _note: not important enough to do right now_
+* Refactor binary serialisation
 * Debug drawing of primitives (this in addition to the current Draw() methods); requires some sort of caching system so they are always drawn on top.
-* Create some graphical and UI components
+* Create some general purpose graphical and UI components such as buttons
 * Refactor: reduce the number of necessary macros in favor of templates where possible.
 
 ***
 ## Optimisations (0)
+
+***
+## Stretch Goals (2)
+* Memory manager with pool allocation; although technically an optimisation, I love the idea of seeing _exactly_ how much memory everything is using because that's pretty rad. _note: not important enough to do right now_
+* Create an SDK application interfacing with Ossium
 
 ***
 
