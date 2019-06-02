@@ -1,4 +1,5 @@
-## In-progress tasks (1)
+## In-progress tasks (2)
+* Standardise spellings of colour -> color (because that's what SDL uses)
 * Implement a data-driven GameEntity system (with spawners and schemas). _note: schemas are now implemented and can be serialised, though not all types can be serialised directly, most notably pointers which will need to be converted to an ID/handle type during serialisation out and then converted back to a valid pointer when a schema is serialised in again._
 
 ## Main focus (6)
