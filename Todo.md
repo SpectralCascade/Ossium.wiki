@@ -1,30 +1,32 @@
-## In-progress tasks (2)
-* Standardise spellings of colour -> color (because that's what SDL uses)
-* Implement a data-driven GameEntity system (with spawners and schemas). _note: schemas are now implemented and can be serialised, though not all types can be serialised directly, most notably pointers which will need to be converted to an ID/handle type during serialisation out and then converted back to a valid pointer when a schema is serialised in again._
+## In-progress tasks (1)
+* Code cleanup/review
 
 ## Main focus (6)
 * Implement missing intersection tests (basic collision detection)
 * Create basic localisation system for strings and OSS_Text (explore Unicode support), probably using CSV files
 * ~Refactor the input system to make it easier to use~ Add support for secondary/alternative bindings, chords etc.?
 * Input system: 'analog' states (e.g. gamepad joystick axis values).
-* Code cleanup/review
 * Write up initial documentation for engine (note: to be done for the 1.0 release)
 
 ***
 
-## Backlog (14)
-* Improve the Text class by implementing multi-line (text wrapping) support as well as Right-To-Left text support
-* Composite animations/animator clips; animations consisting of multiple individual animations.
-* Feature: Flat 2D texture mapping to any polygon
-* Feature: Bezier-curve based tweening system
-* Refactor: Service locator?
-* Refactor ECS (possibly use SFINAE for method detection? CRTP will not be possible, as it is not generic enough)
+## Backlog (7)
+* Refactor ECS (possibly use SFINAE for detection of Update/Render methods?)
 * Investigate implementation and use of CVars in quake-based game engines; would it be beneficial to use a similar system?
 * Modify the audio system to support linear volume and dB levels in addition to the current normalised logarithmic scale
 * Refactor binary serialisation
 * Debug drawing of primitives (this in addition to the current Draw() methods); requires some sort of caching system so they are always drawn on top.
-* Create some general purpose graphical and UI components such as buttons
 * Refactor: reduce the number of necessary macros in favor of templates where possible.
+* Implement a data-driven GameEntity system (with spawners and schemas). _note: schemas are now implemented and can be serialised, though not all types can be serialised directly, most notably pointers which will need to be converted to an ID/handle type during serialisation out and then converted back to a valid pointer when a schema is serialised in again._
+
+***
+
+## Post Alpha release (5)
+* Create some general purpose graphical and UI components such as buttons
+* Improve the Text class by implementing multi-line (text wrapping) support as well as Right-To-Left text support
+* Composite animations/animator clips; animations consisting of multiple individual animations.
+* Feature: Flat 2D texture mapping to any polygon
+* Feature: Bezier-curve based tweening system
 
 ***
 ## Optimisations (0)
@@ -43,7 +45,7 @@
 
 ***
 
-### Completed tasks (25):
+### Completed tasks (26):
 * Replace OSS_Timer and OSS_TimeLine - either combine functionality of the two or place in a single file
 * Remove all 'OSS_' prefixes and implement namespace ossium {} instead
 * Create a renderer class supporting rendering layers and culling
@@ -70,3 +72,5 @@ _Note: I will continue to use SDL_mixer due it's simplicity; true dynamic crossf
 * Ensure that components cannot be inadvertantly copied (i.e. only allowed to be referenced or use pointers)
 * Create some simple random utility classes/functions
 * Refactor the event system to make it nicer to use (perhaps add methods for getting values by their actual data type) and add JSON serialisation support.
+* Standardise spellings of colour -> color (because that's what SDL uses)
+* ~Refactor: Service locator?~ Idea scrapped. I want to reduce static dependencies in the core engine where possible, with exceptions only when appropriate.
