@@ -1,4 +1,5 @@
-## In-progress tasks (1)
+## In-progress tasks (2)
+* Setup debug drawing system (including debug text)
 * Code cleanup/review
 
 ## Main focus (6)
