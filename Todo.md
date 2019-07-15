@@ -1,5 +1,4 @@
-## In-progress tasks (2)
-* Setup debug drawing system (including debug text)
+## In-progress tasks (1)
 * Code cleanup/review
 
 ## Main focus (6)
@@ -46,7 +45,7 @@
 
 ***
 
-### Completed tasks (26):
+### Completed tasks (27):
 * Replace OSS_Timer and OSS_TimeLine - either combine functionality of the two or place in a single file
 * Remove all 'OSS_' prefixes and implement namespace ossium {} instead
 * Create a renderer class supporting rendering layers and culling
@@ -75,3 +74,4 @@ _Note: I will continue to use SDL_mixer due it's simplicity; true dynamic crossf
 * Refactor the event system to make it nicer to use (perhaps add methods for getting values by their actual data type) and add JSON serialisation support.
 * Standardise spellings of colour -> color (because that's what SDL uses)
 * ~Refactor: Service locator?~ Idea scrapped. I want to reduce static dependencies in the core engine where possible, with exceptions only when appropriate.
+* Setup debug drawing system (including debug text)
