@@ -1,8 +1,9 @@
-## In-progress tasks (1)
+## In-progress tasks (3)
+* Implement missing intersection tests (basic collision detection)
+* Implement SAT collision detection for polygons (note: perhaps try out the GJK algorithm too!)
 * Code cleanup/review
 
 ## Main focus (6)
-* Implement missing intersection tests (basic collision detection)
 * Create basic localisation system for strings and OSS_Text (explore Unicode support), probably using CSV files
 * ~Refactor the input system to make it easier to use~ Add support for secondary/alternative bindings, chords etc.?
 * Input system: 'analog' states (e.g. gamepad joystick axis values).
