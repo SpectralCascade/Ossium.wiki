@@ -1,4 +1,5 @@
-## In-progress tasks (3)
+## In-progress tasks (4)
+* Refactor or deprecate ResourceController and related code (e.g. Init() methods in resource classes such as Font)
 * Implement missing intersection tests (basic collision detection)
 * Implement SAT collision detection for polygons (note: perhaps try out the GJK algorithm too!)
 * Code cleanup/review
