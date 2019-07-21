@@ -1,19 +1,19 @@
-## In-progress tasks (5)
+## In-progress tasks (3)
 * Deprecate current Finite State Machine code, replace it with a better system.
 * Refactor or deprecate ResourceController and related code (e.g. Init() methods in resource classes such as Font)
-* Implement missing intersection tests (basic collision detection)
-* Implement SAT collision detection for polygons (note: perhaps try out the GJK algorithm too!)
 * Code cleanup/review
 
-## Main focus (4)
+## Main focus (3)
+* Implement missing intersection tests (basic collision detection)
+* Implement SAT collision detection for polygons (note: perhaps try out the GJK algorithm too!)
 * Create basic localisation system for strings and OSS_Text (explore Unicode support), probably using CSV files
-* ~Refactor the input system to make it easier to use~ Add support for secondary/alternative bindings, chords etc.?
-* Input system: 'analog' states (e.g. gamepad joystick axis values).
-* Write up initial documentation for engine (note: to be done for the 1.0 release)
 
 ***
 
-## Backlog (7)
+## Backlog (10)
+* ~Refactor the input system to make it easier to use~ Add support for secondary/alternative bindings, chords etc.?
+* Input system: 'analog' states (e.g. gamepad joystick axis values).
+* Write up initial documentation for engine (note: to be done for the 1.0 release)
 * Refactor ECS (possibly use SFINAE for detection of Update/Render methods?)
 * Investigate implementation and use of CVars in quake-based game engines; would it be beneficial to use a similar system?
 * Modify the audio system to support linear volume and dB levels in addition to the current normalised logarithmic scale
