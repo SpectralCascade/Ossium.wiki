@@ -3,7 +3,8 @@
 * Refactor or deprecate ResourceController and related code (e.g. Init() methods in resource classes such as Font)
 * Code cleanup/review
 
-## Main focus (4)
+## Main focus (5)
+* Implement a text rendering subsystem to optimise text drawing (if we draw the same text multiple times, we shouldn't create a texture for each individual instance where we use it. In fact, we could optimise this further by not rendering coloured text, instead rendering text in white and then colour modulating the texture as necessary).
 * Create spatial partitioning utilities (grid and binary tree)
 * Implement missing intersection tests (basic collision detection)
 * Implement SAT collision detection for polygons (note: perhaps try out the GJK algorithm too!)
