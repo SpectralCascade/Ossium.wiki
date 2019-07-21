@@ -3,7 +3,8 @@
 * Refactor or deprecate ResourceController and related code (e.g. Init() methods in resource classes such as Font)
 * Code cleanup/review
 
-## Main focus (3)
+## Main focus (4)
+* Create spatial partitioning utilities (grid and binary tree)
 * Implement missing intersection tests (basic collision detection)
 * Implement SAT collision detection for polygons (note: perhaps try out the GJK algorithm too!)
 * Create basic localisation system for strings and OSS_Text (explore Unicode support), probably using CSV files
