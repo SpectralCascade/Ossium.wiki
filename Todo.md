@@ -1,4 +1,5 @@
-## In-progress tasks (2)
+## In-progress tasks (3)
+* Implement generic colliders
 * Create spatial partitioning utilities (grid and binary tree)
 * Code cleanup/review
 
