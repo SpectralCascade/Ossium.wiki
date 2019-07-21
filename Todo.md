@@ -1,11 +1,11 @@
-## In-progress tasks (3)
-* Deprecate current Finite State Machine code, replace it with a better system.
-* Refactor or deprecate ResourceController and related code (e.g. Init() methods in resource classes such as Font)
+## In-progress tasks (2)
+* Create spatial partitioning utilities (grid and binary tree)
 * Code cleanup/review
 
-## Main focus (5)
+## Main focus (6)
+* Deprecate current Finite State Machine code, replace it with a better system.
+* Refactor or deprecate ResourceController and related code (e.g. Init() methods in resource classes such as Font)
 * Implement a text rendering subsystem to optimise text drawing (if we draw the same text multiple times, we shouldn't create a texture for each individual instance where we use it. In fact, we could optimise this further by not rendering coloured text, instead rendering text in white and then colour modulating the texture as necessary).
-* Create spatial partitioning utilities (grid and binary tree)
 * Implement missing intersection tests (basic collision detection)
 * Implement SAT collision detection for polygons (note: perhaps try out the GJK algorithm too!)
 * Create basic localisation system for strings and OSS_Text (explore Unicode support), probably using CSV files
