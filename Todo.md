@@ -1,5 +1,5 @@
 ## In-progress tasks (3)
-* ~Implement generic colliders~ Integrate the Box2D physics engine into Ossium
+* ~Implement generic colliders~ Integrate the Box2D physics engine into Ossium; setup static linking?
 * Create spatial partitioning utilities (grid and binary tree) (note: can probably utilise Box2D classes)
 * Code cleanup/review
 
