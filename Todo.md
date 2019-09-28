@@ -1,4 +1,5 @@
-## In-progress tasks (3)
+## In-progress tasks (4)
+* Implement ToString() and FromString() in schemas, components and entities.
 * Implement a data-driven GameEntity system (with spawners and schemas). _note: schemas are now implemented and can be serialised, though not all types can be serialised directly, most notably pointers which will need to be converted to an ID/handle type during serialisation out and then converted back to a valid pointer when a schema is serialised in again._
 * ~Implement generic colliders~ Integrate the Box2D physics engine into Ossium (static linking has been setup now)
 * Code cleanup/review
