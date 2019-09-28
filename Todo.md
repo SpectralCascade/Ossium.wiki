@@ -1,19 +1,20 @@
 ## In-progress tasks (3)
-* ~Implement generic colliders~ Integrate the Box2D physics engine into Ossium; setup static linking?
-* Create spatial partitioning utilities (grid and binary tree) (note: can probably utilise Box2D classes)
+* Implement a data-driven GameEntity system (with spawners and schemas). _note: schemas are now implemented and can be serialised, though not all types can be serialised directly, most notably pointers which will need to be converted to an ID/handle type during serialisation out and then converted back to a valid pointer when a schema is serialised in again._
+* ~Implement generic colliders~ Integrate the Box2D physics engine into Ossium (static linking has been setup now)
 * Code cleanup/review
 
-## Main focus (6)
+## Main focus (7)
 * Deprecate current Finite State Machine code, replace it with a better system.
 * Refactor or deprecate ResourceController and related code (e.g. Init() methods in resource classes such as Font)
 * Implement a text rendering subsystem to optimise text drawing (if we draw the same text multiple times, we shouldn't create a texture for each individual instance where we use it. In fact, we could optimise this further by not rendering coloured text, instead rendering text in white and then colour modulating the texture as necessary).
 * Implement missing intersection tests (basic collision detection)
 * Implement SAT collision detection for polygons (note: perhaps try out the GJK algorithm too!)
 * Create basic localisation system for strings and OSS_Text (explore Unicode support), probably using CSV files
+* Create spatial partitioning utilities (grid and binary tree) (note: can probably utilise Box2D classes)
 
 ***
 
-## Backlog (11)
+## Backlog (10)
 * ~Refactor the input system to make it easier to use~ Add support for secondary/alternative bindings, chords etc.?
 * Input system: 'analog' states (e.g. gamepad joystick axis values).
 * Write up initial documentation for engine (note: to be done for the 1.0 release)
@@ -23,7 +24,6 @@
 * Refactor binary serialisation
 * Debug drawing of primitives (this in addition to the current Draw() methods); requires some sort of caching system so they are always drawn on top.
 * Refactor: reduce the number of necessary macros in favor of templates where possible.
-* Implement a data-driven GameEntity system (with spawners and schemas). _note: schemas are now implemented and can be serialised, though not all types can be serialised directly, most notably pointers which will need to be converted to an ID/handle type during serialisation out and then converted back to a valid pointer when a schema is serialised in again._
 * Re-structure the source files hierarchy so it's easier to navigate the codebase.
 
 ***
