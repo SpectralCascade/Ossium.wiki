@@ -1,5 +1,4 @@
-## In-progress tasks (4)
-* Implement ToString() and FromString() in schemas, components and entities.
+## In-progress tasks (3)
 * Implement a data-driven GameEntity system (with spawners and schemas). _note: schemas are now implemented and can be serialised, though not all types can be serialised directly, most notably pointers which will need to be converted to an ID/handle type during serialisation out and then converted back to a valid pointer when a schema is serialised in again._
 * ~Implement generic colliders~ Integrate the Box2D physics engine into Ossium (static linking has been setup now)
 * Code cleanup/review
@@ -52,7 +51,7 @@
 
 ***
 
-### Completed tasks (27):
+### Completed tasks (28):
 * Replace OSS_Timer and OSS_TimeLine - either combine functionality of the two or place in a single file
 * Remove all 'OSS_' prefixes and implement namespace ossium {} instead
 * Create a renderer class supporting rendering layers and culling
@@ -82,3 +81,4 @@ _Note: I will continue to use SDL_mixer due it's simplicity; true dynamic crossf
 * Standardise spellings of colour -> color (because that's what SDL uses)
 * ~Refactor: Service locator?~ Idea scrapped. I want to reduce static dependencies in the core engine where possible, with exceptions only when appropriate.
 * Setup debug drawing system (including debug text)
+* Implement ToString() and FromString() in schemas, components and entities.
