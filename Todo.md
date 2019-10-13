@@ -1,10 +1,10 @@
 ## In-progress tasks (3)
-* Implement ToString() and FromString() for unordered maps.
 * Implement a data-driven GameEntity system (with spawners and schemas). _note: schemas are now implemented and can be serialised, though not all types can be serialised directly, most notably pointers which will need to be converted to an ID/handle type during serialisation out and then converted back to a valid pointer when a schema is serialised in again._
 * ~Implement generic colliders~ Integrate the Box2D physics engine into Ossium (static linking has been setup now)
 * Code cleanup/review
 
-## Main focus (6)
+## Main focus (7)
+* Implement ToString() and FromString() for unordered maps.
 * Deprecate current Finite State Machine code, replace it with a better system.
 * Refactor or deprecate ResourceController and related code (e.g. Init() methods in resource classes such as Font)
 * Implement a text rendering subsystem to optimise text drawing (if we draw the same text multiple times, we shouldn't create a texture for each individual instance where we use it. In fact, we could optimise this further by not rendering coloured text, instead rendering text in white and then colour modulating the texture as necessary).
