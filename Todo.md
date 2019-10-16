@@ -14,7 +14,7 @@
 
 ***
 
-## Backlog (10)
+## Backlog (11)
 * ~Refactor the input system to make it easier to use~ Add support for secondary/alternative bindings, chords etc.?
 * Input system: 'analog' states (e.g. gamepad joystick axis values).
 * Write up initial documentation for engine (note: to be done for the 1.0 release)
@@ -25,6 +25,7 @@
 * Debug drawing of primitives (this in addition to the current Draw() methods); requires some sort of caching system so they are always drawn on top.
 * Refactor: reduce the number of necessary macros in favor of templates where possible.
 * Re-structure the source files hierarchy so it's easier to navigate the codebase.
+* Setup premake support.
 
 ***
 
