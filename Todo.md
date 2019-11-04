@@ -1,4 +1,5 @@
-## In-progress tasks (1)
+## In-progress tasks (2)
+* Move away from statically generated UIDs (especially for the ECS; use actual component names instead)
 * Code cleanup/review
 
 ## Main focus (8)
