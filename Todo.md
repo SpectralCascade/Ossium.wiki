@@ -1,5 +1,4 @@
-## In-progress tasks (3)
-* Implement a data-driven GameEntity system (with spawners and schemas). _note: schemas are now implemented and can be serialised, though not all types can be serialised directly, most notably pointers which will need to be converted to an ID/handle type during serialisation out and then converted back to a valid pointer when a schema is serialised in again._
+## In-progress tasks (2)
 * ~Implement generic colliders~ Integrate the Box2D physics engine into Ossium (static linking has been setup now)
 * Code cleanup/review
 
@@ -84,3 +83,4 @@ _Note: I will continue to use SDL_mixer due it's simplicity; true dynamic crossf
 * ~Refactor: Service locator?~ Idea scrapped. I want to reduce static dependencies in the core engine where possible, with exceptions only when appropriate.
 * Setup debug drawing system (including debug text)
 * Implement ToString() and FromString() in schemas, components and entities.
+* Implement a data-driven GameEntity system (with spawners and schemas). _note: only pointers to entities and components can be serialised, all other pointers are serialised as "null"._
