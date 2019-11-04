@@ -52,7 +52,7 @@
 
 ***
 
-### Completed tasks (28):
+### Completed tasks (30):
 * Replace OSS_Timer and OSS_TimeLine - either combine functionality of the two or place in a single file
 * Remove all 'OSS_' prefixes and implement namespace ossium {} instead
 * Create a renderer class supporting rendering layers and culling
