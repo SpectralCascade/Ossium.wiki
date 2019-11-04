@@ -1,5 +1,5 @@
 ## In-progress tasks (2)
-* Move away from statically generated UIDs (especially for the ECS; use actual component names instead)
+* Move away from statically generated UIDs for ECS serialisation, instead utilise type names (though UIDs should still be used at runtime for optimal performance)
 * Code cleanup/review
 
 ## Main focus (8)
