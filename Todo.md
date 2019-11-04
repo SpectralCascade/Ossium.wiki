@@ -1,19 +1,11 @@
 ## In-progress tasks (1)
-* Code cleanup/review
+* MAJOR code review + cleanup
 
-## Main focus (8)
-* Implement ToString() and FromString() for unordered maps.
-* Deprecate current Finite State Machine code, replace it with a better system.
-* Refactor or deprecate ResourceController and related code (e.g. Init() methods in resource classes such as Font)
-* Implement a text rendering subsystem to optimise text drawing (if we draw the same text multiple times, we shouldn't create a texture for each individual instance where we use it. In fact, we could optimise this further by not rendering coloured text, instead rendering text in white and then colour modulating the texture as necessary).
-* Implement missing intersection tests (basic collision detection)
-* Create basic localisation system for strings and OSS_Text (explore Unicode support), probably using CSV files
-* Create spatial partitioning utilities (grid and binary tree) (note: can probably utilise Box2D classes)
-* ~Implement generic colliders~ Integrate the Box2D physics engine into Ossium (static linking has been setup now)
+## Main focus (0)
 
 ***
 
-## Backlog (12)
+## Backlog (18)
 * ~Refactor the input system to make it easier to use~ Add support for secondary/alternative bindings, chords etc.?
 * Input system: 'analog' states (e.g. gamepad joystick axis values).
 * Write up initial documentation for engine (note: to be done for the 1.0 release)
@@ -26,6 +18,12 @@
 * Re-structure the source files hierarchy so it's easier to navigate the codebase.
 * Setup premake support.
 * JSON file streaming support.
+* Basic localisation system for strings and OSS_Text (explore Unicode support), probably using CSV files
+* Implement ToString() and FromString() for unordered maps.
+* Implement a text rendering subsystem to optimise text drawing (if we draw the same text multiple times, we shouldn't create a texture for each individual instance where we use it. In fact, we could optimise this further by not rendering coloured text, instead rendering text in white and then colour modulating the texture as necessary).
+* Deprecate current Finite State Machine code, replace it with a better system.
+* Refactor or deprecate ResourceController and related code (e.g. Init() methods in resource classes such as Font)
+* ~Implement generic colliders~ Integrate the Box2D physics engine into Ossium (static linking has been setup now)
 
 ***
 
