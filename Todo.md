@@ -1,5 +1,4 @@
-## In-progress tasks (2)
-* Move away from statically generated UIDs for ECS serialisation, instead utilise type names (though UIDs should still be used at runtime for optimal performance)
+## In-progress tasks (1)
 * Code cleanup/review
 
 ## Main focus (8)
@@ -53,7 +52,7 @@
 
 ***
 
-### Completed tasks (30):
+### Completed tasks (31):
 * Replace OSS_Timer and OSS_TimeLine - either combine functionality of the two or place in a single file
 * Remove all 'OSS_' prefixes and implement namespace ossium {} instead
 * Create a renderer class supporting rendering layers and culling
@@ -85,3 +84,4 @@ _Note: I will continue to use SDL_mixer due it's simplicity; true dynamic crossf
 * Setup debug drawing system (including debug text)
 * Implement ToString() and FromString() in schemas, components and entities.
 * Implement a data-driven GameEntity system (with spawners and schemas). _note: while most value types can be serialised the only pointers that can be serialised must be either entity or component-derived pointers (all other pointers are serialised as "null")._
+* Move away from statically generated UIDs for ECS serialisation, instead utilise type names (though UIDs should still be used at runtime for optimal performance)
