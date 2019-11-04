@@ -1,8 +1,7 @@
-## In-progress tasks (2)
-* ~Implement generic colliders~ Integrate the Box2D physics engine into Ossium (static linking has been setup now)
+## In-progress tasks (1)
 * Code cleanup/review
 
-## Main focus (7)
+## Main focus (8)
 * Implement ToString() and FromString() for unordered maps.
 * Deprecate current Finite State Machine code, replace it with a better system.
 * Refactor or deprecate ResourceController and related code (e.g. Init() methods in resource classes such as Font)
@@ -10,6 +9,7 @@
 * Implement missing intersection tests (basic collision detection)
 * Create basic localisation system for strings and OSS_Text (explore Unicode support), probably using CSV files
 * Create spatial partitioning utilities (grid and binary tree) (note: can probably utilise Box2D classes)
+* ~Implement generic colliders~ Integrate the Box2D physics engine into Ossium (static linking has been setup now)
 
 ***
 
