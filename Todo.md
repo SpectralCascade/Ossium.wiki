@@ -1,5 +1,6 @@
-## In-progress tasks (1)
-* MAJOR code review + cleanup
+## In-progress tasks (2)
+* Create an EngineSystem class that contains a game loop and controls core game systems such as an ECS, the physics engine, renderer, audio and resource loader.
+* Resource controller overhaul
 
 ## Main focus (0)
 
