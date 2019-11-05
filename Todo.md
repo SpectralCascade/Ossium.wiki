@@ -5,7 +5,7 @@
 
 ***
 
-## Backlog (18)
+## Backlog (19)
 * ~Refactor the input system to make it easier to use~ Add support for secondary/alternative bindings, chords etc.?
 * Input system: 'analog' states (e.g. gamepad joystick axis values).
 * Write up initial documentation for engine (note: to be done for the 1.0 release)
@@ -24,6 +24,7 @@
 * Deprecate current Finite State Machine code, replace it with a better system.
 * Refactor or deprecate ResourceController and related code (e.g. Init() methods in resource classes such as Font)
 * ~Implement generic colliders~ Integrate the Box2D physics engine into Ossium (static linking has been setup now)
+* Implement a global crash handler (see std::signal() and std::set_terminate(); beware of multi-threaded signal handling!).
 
 ***
 
