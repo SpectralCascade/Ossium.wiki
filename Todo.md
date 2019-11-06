@@ -1,6 +1,6 @@
 ## In-progress tasks (3)
 * Create an EngineSystem class that contains a game loop and controls core game systems such as an ECS, the physics engine, renderer, audio and resource loader.
-* Find a way to ensure schemas can work with irregular memory layouts (i.e. such that member offsets always work however complex a class/struct may be).
+* Find a way to ensure schemas can work with irregular memory layouts (i.e. such that member offsets always work however complex a class/struct hierarchy may be).
 * Resource controller overhaul.
 
 ## Main focus (0)
