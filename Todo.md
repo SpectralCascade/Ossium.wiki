@@ -1,7 +1,6 @@
-## In-progress tasks (3)
+## In-progress tasks (2)
 * Create an EngineSystem class that contains a game loop and controls core game systems such as an ECS, the physics engine, renderer, audio and resource loader.
 * Find a way to ensure schemas can work with irregular memory layouts (i.e. such that member offsets always work however complex a class/struct hierarchy may be).
-* Resource controller overhaul.
 
 ## Main focus (0)
 
@@ -88,3 +87,4 @@ _Note: I will continue to use SDL_mixer due it's simplicity; true dynamic crossf
 * Implement a data-driven GameEntity system (with spawners and schemas). _note: while most value types can be serialised the only pointers that can be serialised must be either entity or component-derived pointers (all other pointers are serialised as "null")._
 * Move away from statically generated UIDs for ECS serialisation, instead utilise type names (though UIDs should still be used at runtime for optimal performance)
 * Decouple the schema system from the ECS.
+* Resource controller overhaul.
