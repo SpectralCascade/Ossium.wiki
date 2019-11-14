@@ -1,9 +1,10 @@
 ## In-progress tasks (3)
 * Create a simple audio controller
+* Make resource pointers serialisable (like Entities and Components)
 * Create an EngineSystem class that contains a game loop and controls core game systems such as an ECS, the physics engine, renderer, audio and resource loader.
-* Find a way to ensure schemas can work with irregular memory layouts (i.e. such that member offsets always work however complex a class/struct hierarchy may be).
 
-## Main focus (0)
+## Main focus (1)
+* Find a way to ensure schemas can work with irregular memory layouts (i.e. such that member offsets always work however complex a class/struct hierarchy may be).
 
 ***
 
