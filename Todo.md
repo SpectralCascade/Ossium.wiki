@@ -1,6 +1,5 @@
-## In-progress tasks (3)
+## In-progress tasks (2)
 * Create a simple audio controller
-* Make resource pointers serialisable (like Entities and Components)
 * Create an EngineSystem class that contains a game loop and controls core game systems such as an ECS, the physics engine, renderer, audio and resource loader.
 
 ## Main focus (1)
