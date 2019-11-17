@@ -1,15 +1,14 @@
 ## In-progress tasks (2)
 * Create an EngineSystem class that contains a game loop and controls core game systems such as an ECS, the physics engine, renderer, audio and resource loader.
-* Create some general purpose graphical and UI components such as buttons, drop-down lists, text fields,
+* Create some general purpose UI components such as buttons, drop-down lists, text fields etc.
 
-## Main focus (3)
-* Implement audio mixer state 'snapshots' with tweening.
-* Extend the Logger class such that it can log to a file.
-* Find a way to ensure schemas can work with irregular memory layouts (i.e. such that member offsets always work however complex a class/struct hierarchy may be).
+## Main focus (2)
+* Setup a build chain, e.g. premake support and test linking Ossium as a shared library.
+* Create an SDK application for Ossium
 
 ***
 
-## Backlog (19)
+## Backlog (20)
 * ~Refactor the input system to make it easier to use~ Add support for secondary/alternative bindings, chords etc.?
 * Input system: 'analog' states (e.g. gamepad joystick axis values).
 * Write up initial documentation for engine (note: to be done for the 1.0 release)
@@ -20,15 +19,16 @@
 * Debug drawing of primitives (this in addition to the current Draw() methods); requires some sort of caching system so they are always drawn on top.
 * Refactor: reduce the number of necessary macros in favor of templates where possible.
 * Re-structure the source files hierarchy so it's easier to navigate the codebase.
-* Setup premake support.
 * JSON file streaming support.
 * Basic localisation system for strings and OSS_Text (explore Unicode support), probably using CSV files
 * Implement ToString() and FromString() for unordered maps.
 * Implement a text rendering subsystem to optimise text drawing (if we draw the same text multiple times, we shouldn't create a texture for each individual instance where we use it. In fact, we could optimise this further by not rendering coloured text, instead rendering text in white and then colour modulating the texture as necessary).
 * Deprecate current Finite State Machine code, replace it with a better system.
-* Refactor or deprecate ResourceController and related code (e.g. Init() methods in resource classes such as Font)
 * ~Implement generic colliders~ Integrate the Box2D physics engine into Ossium (static linking has been setup now)
 * Implement a global crash handler (see std::signal() and std::set_terminate(); beware of multi-threaded signal handling!).
+* Implement audio mixer state 'snapshots' with tweening.
+* Extend the Logger class such that it can log to a file.
+* Find a way to ensure schemas can work with irregular memory layouts (i.e. such that member offsets always work however complex a class/struct hierarchy may be).
 
 ***
 
@@ -44,7 +44,6 @@
 ***
 ## Stretch Goals (2)
 * Memory manager with pool allocation; although technically an optimisation, I love the idea of seeing _exactly_ how much memory everything is using because that's pretty rad. _note: not important enough to do right now_
-* Create an SDK application interfacing with Ossium
 
 ***
 
@@ -89,6 +88,7 @@ _Note: I will continue to use SDL_mixer due it's simplicity; true dynamic crossf
 * Implement a data-driven GameEntity system (with spawners and schemas). _note: while most value types can be serialised the only pointers that can be serialised must be either entity or component-derived pointers (all other pointers are serialised as "null")._
 * Move away from statically generated UIDs for ECS serialisation, instead utilise type names (though UIDs should still be used at runtime for optimal performance)
 * Decouple the schema system from the ECS.
+* Refactor or deprecate ResourceController and related code (e.g. Init() methods in resource classes such as Font)
 * Resource controller overhaul.
 * Create a simple audio controller
 * Split up basics.h into smaller files
