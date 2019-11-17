@@ -1,14 +1,14 @@
-## In-progress tasks (2)
+## In-progress tasks
 * Create an EngineSystem class that contains a game loop and controls core game systems such as an ECS, the physics engine, renderer, audio and resource loader.
 * Create some general purpose UI components such as buttons, drop-down lists, text fields etc.
 
-## Main focus (2)
+## Main focus
 * Setup a build chain, e.g. premake support and test linking Ossium as a shared library.
 * Create an SDK application for Ossium
 
 ***
 
-## Backlog (20)
+## Backlog
 * ~Refactor the input system to make it easier to use~ Add support for secondary/alternative bindings, chords etc.?
 * Input system: 'analog' states (e.g. gamepad joystick axis values).
 * Write up initial documentation for engine (note: to be done for the 1.0 release)
@@ -32,29 +32,29 @@
 
 ***
 
-## Post Alpha release (4)
+## Post Alpha release
 * Improve the Text class by implementing multi-line (text wrapping) support as well as Right-To-Left text support
 * Composite animations/animator clips; animations consisting of multiple individual animations.
 * Feature: Flat 2D texture mapping to any polygon
 * Feature: Bezier-curve based tweening system
 
 ***
-## Optimisations (0)
+## Optimisations
 
 ***
-## Stretch Goals (2)
+## Stretch Goals
 * Memory manager with pool allocation; although technically an optimisation, I love the idea of seeing _exactly_ how much memory everything is using because that's pretty rad. _note: not important enough to do right now_
 
 ***
 
-## Continuous-Tasks (3)
+## Continuous-Tasks
 * Create unit tests for all modules
 * Use more namespaces!
 * Replace pointers with const references where appropriate, e.g. Render() methods that require a Renderer instance
 
 ***
 
-### Completed tasks (34):
+### Completed tasks:
 * Replace OSS_Timer and OSS_TimeLine - either combine functionality of the two or place in a single file
 * Remove all 'OSS_' prefixes and implement namespace ossium {} instead
 * Create a renderer class supporting rendering layers and culling
