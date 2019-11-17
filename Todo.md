@@ -1,5 +1,6 @@
-## In-progress tasks (1)
+## In-progress tasks (2)
 * Create an EngineSystem class that contains a game loop and controls core game systems such as an ECS, the physics engine, renderer, audio and resource loader.
+* Create some general purpose graphical and UI components such as buttons, drop-down lists, text fields,
 
 ## Main focus (3)
 * Implement audio mixer state 'snapshots' with tweening.
@@ -31,8 +32,7 @@
 
 ***
 
-## Post Alpha release (5)
-* Create some general purpose graphical and UI components such as buttons
+## Post Alpha release (4)
 * Improve the Text class by implementing multi-line (text wrapping) support as well as Right-To-Left text support
 * Composite animations/animator clips; animations consisting of multiple individual animations.
 * Feature: Flat 2D texture mapping to any polygon
