@@ -1,5 +1,4 @@
-## In-progress tasks (3)
-* Split up basics.h into smaller files
+## In-progress tasks (2)
 * Setup a simple logging system
 * Create an EngineSystem class that contains a game loop and controls core game systems such as an ECS, the physics engine, renderer, audio and resource loader.
 
@@ -56,7 +55,7 @@
 
 ***
 
-### Completed tasks (32):
+### Completed tasks (33):
 * Replace OSS_Timer and OSS_TimeLine - either combine functionality of the two or place in a single file
 * Remove all 'OSS_' prefixes and implement namespace ossium {} instead
 * Create a renderer class supporting rendering layers and culling
@@ -92,3 +91,4 @@ _Note: I will continue to use SDL_mixer due it's simplicity; true dynamic crossf
 * Decouple the schema system from the ECS.
 * Resource controller overhaul.
 * Create a simple audio controller
+* Split up basics.h into smaller files
