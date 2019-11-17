@@ -1,8 +1,9 @@
 ## In-progress tasks (1)
 * Create an EngineSystem class that contains a game loop and controls core game systems such as an ECS, the physics engine, renderer, audio and resource loader.
 
-## Main focus (2)
+## Main focus (3)
 * Implement audio mixer state 'snapshots' with tweening.
+* Extend the Logger class such that it can log to a file.
 * Find a way to ensure schemas can work with irregular memory layouts (i.e. such that member offsets always work however complex a class/struct hierarchy may be).
 
 ***
