@@ -1,6 +1,4 @@
 ## In-progress tasks
-* Decouple the Renderer and other unrelated subsystems from the ECS system.
-* Create an EngineSystem class that contains a game loop and controls core game systems such as an ECS, the physics engine, renderer, audio and resource loader.
 * Create some general purpose UI components such as buttons, drop-down lists, text fields etc.
 
 ## Main focus
@@ -94,3 +92,5 @@ _Note: I will continue to use SDL_mixer due it's simplicity; true dynamic crossf
 * Create a simple audio controller
 * Split up basics.h into smaller files
 * Setup a simple logging system
+* Decouple the Renderer and other unrelated subsystems from the ECS system.
+* Create an EngineSystem class that contains a game loop and controls core game systems such as an ECS, the physics engine, renderer, audio and resource loader. _note: core services (e.g. ResourceController) must be passed into the constructor_
