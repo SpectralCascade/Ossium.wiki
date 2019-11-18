@@ -1,5 +1,5 @@
 ## In-progress tasks
-* Decouple the Renderer and other unrelated subsystems the core ECS system.
+* Decouple the Renderer and other unrelated subsystems from the ECS system.
 * Create an EngineSystem class that contains a game loop and controls core game systems such as an ECS, the physics engine, renderer, audio and resource loader.
 * Create some general purpose UI components such as buttons, drop-down lists, text fields etc.
 
