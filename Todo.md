@@ -1,4 +1,5 @@
 ## In-progress tasks
+* Minor modifications to component setup methods (OnCreate, OnInit etc.), make sure GraphicsComponent cannot be overridden.
 * Create some general purpose UI components such as buttons, drop-down lists, text fields etc.
 
 ## Main focus
