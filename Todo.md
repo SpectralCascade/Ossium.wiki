@@ -1,5 +1,4 @@
 ## In-progress tasks
-* Minor modifications to component setup methods (OnCreate, OnInit etc.), make sure GraphicsComponent cannot be overridden.
 * Create some general purpose UI components such as buttons, drop-down lists, text fields etc.
 
 ## Main focus
@@ -95,3 +94,4 @@ _Note: I will continue to use SDL_mixer due it's simplicity; true dynamic crossf
 * Setup a simple logging system
 * Decouple the Renderer and other unrelated subsystems from the ECS system.
 * Create an EngineSystem class that contains a game loop and controls core game systems such as an ECS, the physics engine, renderer, audio and resource loader. _note: core services (e.g. ResourceController) must be passed into the constructor_
+* Minor modifications to component setup methods (OnCreate, OnInit etc.)~, make sure GraphicsComponent cannot be overridden.~ _note: made setup methods virtual so they should be called up the inheritance hierarchy if you override them._
