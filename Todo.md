@@ -2,7 +2,7 @@
 * Create some general purpose UI components such as buttons, drop-down lists, text fields etc.
 
 ## Main focus
-* Setup a build chain, e.g. premake support and test linking Ossium as a shared library.
+* Setup a build chain, e.g. premake support and test linking Ossium as a dynamic library.
 * Create an SDK application for Ossium
 
 ***
