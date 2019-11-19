@@ -1,8 +1,10 @@
 ## In-progress tasks
-* Create some general purpose UI components such as buttons, drop-down lists, text fields etc.
+* Code clean-up and general tidy up; identify critical non-component modules for refactoring (e.g. Renderer)
+* Setup a build chain, e.g. premake support and test linking Ossium as a dynamic library.
 
 ## Main focus
-* Setup a build chain, e.g. premake support and test linking Ossium as a dynamic library.
+* Implement ToString() and FromString() for unordered maps (_test if this works now_).
+* Create some general purpose UI components such as buttons, drop-down lists, text fields etc.
 * Create an SDK application for Ossium
 
 ***
@@ -20,7 +22,6 @@
 * Re-structure the source files hierarchy so it's easier to navigate the codebase.
 * JSON file streaming support.
 * Basic localisation system for strings and OSS_Text (explore Unicode support), probably using CSV files
-* Implement ToString() and FromString() for unordered maps.
 * Implement a text rendering subsystem to optimise text drawing (if we draw the same text multiple times, we shouldn't create a texture for each individual instance where we use it. In fact, we could optimise this further by not rendering coloured text, instead rendering text in white and then colour modulating the texture as necessary).
 * Deprecate current Finite State Machine code, replace it with a better system.
 * ~Implement generic colliders~ Integrate the Box2D physics engine into Ossium (static linking has been setup now)
