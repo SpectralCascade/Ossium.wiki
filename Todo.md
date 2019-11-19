@@ -81,7 +81,7 @@ _Note: I will continue to use SDL_mixer due it's simplicity; true dynamic crossf
 * Create some simple random utility classes/functions
 * Refactor the event system to make it nicer to use (perhaps add methods for getting values by their actual data type) and add JSON serialisation support.
 * Standardise spellings of colour -> color (because that's what SDL uses)
-* ~Refactor: Service locator?~ Idea scrapped. I want to reduce static dependencies in the core engine where possible, with exceptions only when appropriate.
+* Refactor: Service locator? ~Idea scrapped. I want to reduce static dependencies in the core engine where possible, with exceptions only when appropriate.~ Implemented in non-static form per ECS instance (individual service instances must be passed to the ECS constructor).
 * Setup debug drawing system (including debug text)
 * Implement ToString() and FromString() in schemas, components and entities.
 * Implement a data-driven GameEntity system (with spawners and schemas). _note: while most value types can be serialised the only pointers that can be serialised must be either entity or component-derived pointers (all other pointers are serialised as "null")._
