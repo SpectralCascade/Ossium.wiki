@@ -1,5 +1,5 @@
 ## In-progress tasks
-* Code clean-up and general tidy up; identify critical non-component modules for refactoring (e.g. Renderer)
+* Refactor input system so contexts are merely collections of actions and states that can be enabled or disabled, such that each individual input handler acts as a service which can have multiple contexts associated with them.
 * Setup a build chain, e.g. premake support and test linking Ossium as a dynamic library.
 
 ## Main focus
@@ -11,7 +11,6 @@
 ***
 
 ## Backlog
-* ~Refactor the input system to make it easier to use~ Add support for secondary/alternative bindings, chords etc.?
 * Input system: 'analog' states (e.g. gamepad joystick axis values).
 * Refactor ECS (possibly use SFINAE for detection of Update/Render methods?)
 * Investigate implementation and use of CVars in quake-based game engines; would it be beneficial to use a similar system?
