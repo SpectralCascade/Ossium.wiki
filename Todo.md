@@ -3,6 +3,7 @@
 * Setup a build chain, e.g. premake support and test linking Ossium as a dynamic library.
 
 ## Main focus
+* Write up documentation for engine core.
 * Implement ToString() and FromString() for unordered maps (_test if this works now_).
 * Create some general purpose UI components such as buttons, drop-down lists, text fields etc.
 * Create an SDK application for Ossium
@@ -12,7 +13,6 @@
 ## Backlog
 * ~Refactor the input system to make it easier to use~ Add support for secondary/alternative bindings, chords etc.?
 * Input system: 'analog' states (e.g. gamepad joystick axis values).
-* Write up initial documentation for engine (note: to be done for the 1.0 release)
 * Refactor ECS (possibly use SFINAE for detection of Update/Render methods?)
 * Investigate implementation and use of CVars in quake-based game engines; would it be beneficial to use a similar system?
 * Modify the audio system to support linear volume and dB levels in addition to the current normalised logarithmic scale
