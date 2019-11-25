@@ -5,12 +5,12 @@
 * Remove DECLARE_ANIMATION and REGISTER_ANIMATION macros, use CRTP instead
 * Write up documentation for engine core.
 * Implement ToString() and FromString() for unordered maps (_test if this works now_).
-* Create some general purpose UI components such as buttons, drop-down lists, text fields etc.
-* Create an SDK application for Ossium
 
 ***
 
 ## Backlog
+* Create some general purpose UI components such as buttons, drop-down lists, text fields etc.
+* Create an SDK application for Ossium
 * Input system: 'analog' states (e.g. gamepad joystick axis values).
 * Refactor ECS (possibly use SFINAE for detection of Update/Render methods?)
 * Investigate implementation and use of CVars in quake-based game engines; would it be beneficial to use a similar system?
