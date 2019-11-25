@@ -1,4 +1,5 @@
 ## In-progress tasks
+* Make the InputController a service.
 * Setup a build chain, e.g. premake support and test linking Ossium as a dynamic library.
 
 ## Main focus
