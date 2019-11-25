@@ -2,6 +2,7 @@
 * Setup a build chain, e.g. premake support and test linking Ossium as a dynamic library.
 
 ## Main focus
+* Remove DECLARE_ANIMATION and REGISTER_ANIMATION macros, use CRTP instead
 * Write up documentation for engine core.
 * Implement ToString() and FromString() for unordered maps (_test if this works now_).
 * Create some general purpose UI components such as buttons, drop-down lists, text fields etc.
