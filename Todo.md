@@ -1,5 +1,4 @@
 ## In-progress tasks
-* Refactor input system so contexts are merely collections of actions and states that can be enabled or disabled, such that each individual input handler acts as a service which can have multiple contexts associated with them.
 * Setup a build chain, e.g. premake support and test linking Ossium as a dynamic library.
 
 ## Main focus
