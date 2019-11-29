@@ -1,5 +1,6 @@
 ## In-progress tasks
 * Setup a build chain, e.g. premake support and test linking Ossium as a dynamic library (core engine only).
+* Investigate ways to efficiently "fake" [hot-swapping](https://en.wikipedia.org/wiki/Hot_swapping), i.e. without using a dynamic library.
 
 ## Main focus
 * Remove DECLARE_ANIMATION and REGISTER_ANIMATION macros, use CRTP instead
