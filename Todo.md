@@ -1,5 +1,4 @@
 ## In-progress tasks
-* Setup a build chain, e.g. premake support and test linking Ossium as a dynamic library (core engine only).
 * Investigate ways to efficiently "fake" [hot-swapping](https://en.wikipedia.org/wiki/Hot_swapping), i.e. without using a dynamic library.
 
 ## Main focus
@@ -97,3 +96,4 @@ _Note: I will continue to use SDL_mixer due it's simplicity; true dynamic crossf
 * Create an EngineSystem class that contains a game loop and controls core game systems such as an ECS, the physics engine, renderer, audio and resource loader. _note: core services (e.g. ResourceController) must be passed into the constructor_
 * Minor modifications to component setup methods (OnCreate, OnInit etc.)~, make sure GraphicsComponent cannot be overridden.~ _note: made setup methods virtual so they should be called up the inheritance hierarchy if you override them._
 * Make the InputController a service.
+* ~Setup a build chain, e.g. premake support~ and test linking Ossium as a dynamic library (core engine only). _note: build tool chain pushed back for alpha release. Cross-platform dynamic library support is too complicated to implement at present due to lack of standardization, so will stick to static library builds._
