@@ -4,12 +4,12 @@
 ## Main focus
 * Remove DECLARE_ANIMATION and REGISTER_ANIMATION macros, use CRTP instead
 * Write up documentation for engine core.
+* Create some general purpose UI components such as buttons, drop-down lists, text fields etc.
 * Implement ToString() and FromString() for unordered maps (_test if this works now_).
 
 ***
 
 ## Backlog
-* Create some general purpose UI components such as buttons, drop-down lists, text fields etc.
 * Create an SDK application for Ossium
 * Input system: 'analog' states (e.g. gamepad joystick axis values).
 * Refactor ECS (possibly use SFINAE for detection of Update/Render methods?)
@@ -18,7 +18,6 @@
 * Refactor binary serialisation
 * Debug drawing of primitives (this in addition to the current Draw() methods); requires some sort of caching system so they are always drawn on top.
 * Refactor: reduce the number of necessary macros in favor of templates where possible.
-* Re-structure the source files hierarchy so it's easier to navigate the codebase.
 * JSON file streaming support.
 * Basic localisation system for strings and OSS_Text (explore Unicode support), probably using CSV files
 * Implement a text rendering subsystem to optimise text drawing (if we draw the same text multiple times, we shouldn't create a texture for each individual instance where we use it. In fact, we could optimise this further by not rendering coloured text, instead rendering text in white and then colour modulating the texture as necessary).
@@ -97,3 +96,4 @@ _Note: I will continue to use SDL_mixer due it's simplicity; true dynamic crossf
 * Minor modifications to component setup methods (OnCreate, OnInit etc.)~, make sure GraphicsComponent cannot be overridden.~ _note: made setup methods virtual so they should be called up the inheritance hierarchy if you override them._
 * Make the InputController a service.
 * ~Setup a build chain, e.g. premake support~ and test linking Ossium as a dynamic library (core engine only). _note: build tool chain pushed back for alpha release. Cross-platform dynamic library support is too complicated to implement at present due to lack of standardization, so will stick to static library builds._
+* Re-structure the source files hierarchy so it's easier to navigate the codebase.
