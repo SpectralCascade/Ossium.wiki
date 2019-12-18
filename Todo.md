@@ -1,7 +1,8 @@
 ## In-progress tasks
-* Create some general purpose UI components such as buttons, drop-down lists, text fields etc.
+* Implement a scene graph (or use the current Entity tree and have transform parenting specified where necessary). Consider use for positional object lookup (using a quadtree or similar structure).
 
 ## Main focus
+* Create some general purpose UI components such as buttons, drop-down lists, text fields etc.
 * Create an SDK application for Ossium
 * Investigate ways to efficiently "fake" [hot-swapping](https://en.wikipedia.org/wiki/Hot_swapping), i.e. without using a dynamic library.
 
