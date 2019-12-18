@@ -2,7 +2,6 @@
 * Investigate ways to efficiently "fake" [hot-swapping](https://en.wikipedia.org/wiki/Hot_swapping), i.e. without using a dynamic library.
 
 ## Main focus
-* Remove DECLARE_ANIMATION and REGISTER_ANIMATION macros, use CRTP instead
 * Write up documentation for engine core.
 * Create some general purpose UI components such as buttons, drop-down lists, text fields etc.
 * Implement ToString() and FromString() for unordered maps (_test if this works now_).
@@ -27,6 +26,7 @@
 * Implement audio mixer state 'snapshots' with tweening.
 * Extend the Logger class such that it can log to a file.
 * Find a way to ensure schemas can work with irregular memory layouts (i.e. such that member offsets always work however complex a class/struct hierarchy may be).
+* Remove DECLARE_ANIMATION and REGISTER_ANIMATION macros, use CRTP instead
 
 ***
 
