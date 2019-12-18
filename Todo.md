@@ -1,15 +1,15 @@
 ## In-progress tasks
-* Investigate ways to efficiently "fake" [hot-swapping](https://en.wikipedia.org/wiki/Hot_swapping), i.e. without using a dynamic library.
+* Create some general purpose UI components such as buttons, drop-down lists, text fields etc.
 
 ## Main focus
-* Write up documentation for engine core.
-* Create some general purpose UI components such as buttons, drop-down lists, text fields etc.
-* Implement ToString() and FromString() for unordered maps (_test if this works now_).
+* Create an SDK application for Ossium
+* Investigate ways to efficiently "fake" [hot-swapping](https://en.wikipedia.org/wiki/Hot_swapping), i.e. without using a dynamic library.
 
 ***
 
 ## Backlog
-* Create an SDK application for Ossium
+* Write up documentation for engine core.
+* Implement ToString() and FromString() for unordered maps (_test if this works now_).
 * Input system: 'analog' states (e.g. gamepad joystick axis values).
 * Refactor ECS (possibly use SFINAE for detection of Update/Render methods?)
 * Investigate implementation and use of CVars in quake-based game engines; would it be beneficial to use a similar system?
