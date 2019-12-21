@@ -3,4 +3,4 @@
 2. Wrap new classes and files with the `Ossium` namespace, and use inline namespaces such as `Graphics` where appropriate.
 3. Cache the count when using `for` loops,
 e.g. `for (int i = 0, counti = myarray.GetSize(); i < counti; i++)`
-5. Please use PascalCase for classes, methods and functions. camelCase is fine for members and variables. Avoid using underscores if you can.
+5. Please use PascalCase for classes, methods and functions. camelCase is fine for members and variables. Avoid using underscores (though this is acceptable for some internal members etc.).
