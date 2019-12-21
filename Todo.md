@@ -1,5 +1,6 @@
 ## In-progress tasks
-* Implement a scene graph (or use the current Entity tree and have transform parenting specified where necessary). Consider use for positional object lookup (using a quadtree or similar structure).
+* Refactor ECS such that entities are NOT stored in a tree/scene graph, but instead an array.
+* Implement a rudimentary hierarchy/scene graph for Transforms. Consider making this work in a way that allows for custom structures (e.g. quad trees).
 
 ## Main focus
 * Create some general purpose UI components such as buttons, drop-down lists, text fields etc.
@@ -12,7 +13,6 @@
 * Write up documentation for engine core.
 * Implement ToString() and FromString() for unordered maps (_test if this works now_).
 * Input system: 'analog' states (e.g. gamepad joystick axis values).
-* Refactor ECS (possibly use SFINAE for detection of Update/Render methods?)
 * Investigate implementation and use of CVars in quake-based game engines; would it be beneficial to use a similar system?
 * Modify the audio system to support linear volume and dB levels in addition to the current normalised logarithmic scale
 * Refactor binary serialisation
