@@ -1,5 +1,5 @@
 ## In-progress tasks
-* Refactor ECS such that entities are NOT stored in a tree/scene graph, but instead an array (_note: I'm actually going to use a slot map or slot array for speed_).
+* [_Warning: consider how this task affects entity active states before implementing!_] Refactor ECS such that entities are NOT stored in a tree/scene graph, but instead an array (_note: I might use a slot map to make things more efficient._).
 * Implement a rudimentary hierarchy/scene graph for Transforms. Consider making this work in a way that allows for custom structures (e.g. quad trees).
 
 ## Main focus
