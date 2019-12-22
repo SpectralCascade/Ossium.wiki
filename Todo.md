@@ -3,6 +3,7 @@
 * Implement a rudimentary hierarchy/scene graph for Transforms. Consider making this work in a way that allows for custom structures (e.g. quad trees).
 
 ## Main focus
+* Add support for schema member string attributes e.g. M("Hidden", string, version_number) which provide meta information about particular members for use in dev tools.
 * Create some general purpose UI components such as buttons, drop-down lists, text fields etc.
 * Create an SDK application for Ossium
 * Investigate ways to efficiently "fake" [hot-swapping](https://en.wikipedia.org/wiki/Hot_swapping), i.e. without using a dynamic library.
