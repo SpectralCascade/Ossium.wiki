@@ -11,6 +11,7 @@
 ***
 
 ## Backlog
+* Consider implementing handles as an alternative to pointers (potentially wrapped in a helper class) for object references.
 * Write up documentation for engine core.
 * Implement ToString() and FromString() for unordered maps (_test if this works now_).
 * Input system: 'analog' states (e.g. gamepad joystick axis values).
