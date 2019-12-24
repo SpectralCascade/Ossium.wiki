@@ -1,7 +1,7 @@
 ## In-progress tasks
+* Create some general purpose UI components such as buttons, drop-down lists, text fields etc.
 
 ## Main focus
-* Create some general purpose UI components such as buttons, drop-down lists, text fields etc.
 * Create an SDK application for Ossium
 
 ***
