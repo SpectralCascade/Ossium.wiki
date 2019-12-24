@@ -1,5 +1,4 @@
 ## In-progress tasks
-* Add support for schema member string attributes e.g. M("Hidden", string, version_number) which provide meta information about particular members for use in dev tools.
 
 ## Main focus
 * Create some general purpose UI components such as buttons, drop-down lists, text fields etc.
@@ -100,3 +99,4 @@ _Note: I will continue to use SDL_mixer due it's simplicity; true dynamic crossf
 * Re-structure the source files hierarchy so it's easier to navigate the codebase.
 * Implement a rudimentary hierarchy/scene graph for Transforms. Consider making this work in a way that allows for custom structures (e.g. quad trees). _note: implemented via ECS entity tree at present. May refactor this so it has it's own hierarchy in future._
 * Investigate ways to efficiently "fake" [hot-swapping](https://en.wikipedia.org/wiki/Hot_swapping), i.e. without using a dynamic library. _note: will likely compile & run as a separate process via the future editor application._
+* Add support for schema member ~string~ attributes e.g. M("Hidden", string, version_number) which provide meta information about particular members for use in dev tools. _note: rather than strings, I've opted for 32-bit integer enumerated attributes._
