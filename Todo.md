@@ -7,8 +7,9 @@
 ***
 
 ## Backlog
-* Consider implementing handles as an alternative to pointers (potentially wrapped in a helper class) for object references.
 * Write up documentation for engine core.
+* Add rudimentary performance profiling support, i.e. time how long certain function calls take (like rendering).
+* Consider implementing handles as an alternative to pointers (potentially wrapped in a helper class) for object references.
 * Implement ToString() and FromString() for unordered maps (_test if this works now_).
 * Input system: 'analog' states (e.g. gamepad joystick axis values).
 * Investigate implementation and use of CVars in quake-based game engines; would it be beneficial to use a similar system?
