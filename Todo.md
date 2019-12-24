@@ -1,6 +1,5 @@
 ## In-progress tasks
 * [_Warning: consider how this task affects entity active states before implementing!_] Refactor ECS such that entities are NOT stored in a tree/scene graph, but instead an array (_note: I might use a slot map to make things more efficient._).
-* Implement a rudimentary hierarchy/scene graph for Transforms. Consider making this work in a way that allows for custom structures (e.g. quad trees).
 
 ## Main focus
 * Add support for schema member string attributes e.g. M("Hidden", string, version_number) which provide meta information about particular members for use in dev tools.
@@ -100,3 +99,4 @@ _Note: I will continue to use SDL_mixer due it's simplicity; true dynamic crossf
 * Make the InputController a service.
 * ~Setup a build chain, e.g. premake support~ and test linking Ossium as a dynamic library (core engine only). _note: build tool chain pushed back for alpha release. Cross-platform dynamic library support is too complicated to implement at present due to lack of standardization, so will stick to static library builds._
 * Re-structure the source files hierarchy so it's easier to navigate the codebase.
+* Implement a rudimentary hierarchy/scene graph for Transforms. Consider making this work in a way that allows for custom structures (e.g. quad trees). _note: implemented via ECS entity tree at present. May refactor this so it has it's own hierarchy in future._
