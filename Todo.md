@@ -2,14 +2,14 @@
 * Integrate the [Nuklear](https://github.com/Immediate-Mode-UI/Nuklear) Immediate-Mode GUI system into Ossium
 
 ## Main focus
-* Create a lightweight UI layout system
-* Create some general purpose UI components such as buttons, drop-down lists, text fields etc.
-* Create an SDK application for Ossium
+* Create a scene editor for Ossium
 
 ***
 
 ## Backlog
 * Write up documentation for engine core.
+* Create a lightweight UI layout system
+* Create some general purpose UI components such as buttons, drop-down lists, text fields etc.
 * Add rudimentary performance profiling support, i.e. time how long certain function calls take (like rendering).
 * Consider implementing handles as an alternative to pointers (potentially wrapped in a helper class) for object references.
 * Implement ToString() and FromString() for unordered maps (_test if this works now_).
