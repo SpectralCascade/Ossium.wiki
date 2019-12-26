@@ -1,8 +1,9 @@
 ## In-progress tasks
-* Create a lightweight UI layout system
-* Create some general purpose UI components such as buttons, drop-down lists, text fields etc.
+* Integrate the (Nuklear)[https://github.com/Immediate-Mode-UI/Nuklear] Immediate-Mode GUI system into Ossium
 
 ## Main focus
+* Create a lightweight UI layout system
+* Create some general purpose UI components such as buttons, drop-down lists, text fields etc.
 * Create an SDK application for Ossium
 
 ***
