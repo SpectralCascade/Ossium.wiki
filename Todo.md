@@ -1,5 +1,5 @@
 ## In-progress tasks
-* Integrate the (Nuklear)[https://github.com/Immediate-Mode-UI/Nuklear] Immediate-Mode GUI system into Ossium
+* Integrate the [Nuklear](https://github.com/Immediate-Mode-UI/Nuklear) Immediate-Mode GUI system into Ossium
 
 ## Main focus
 * Create a lightweight UI layout system
