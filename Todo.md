@@ -7,12 +7,11 @@
  - selection fields (radio buttons)
  - drop-down lists
  - horizontal + vertical layout switching
- - drag-and-drop object reference fields
- - images
 
 ## Main focus
 * [Editor] Setup menu bar in main window
 * [Editor] Implement dockable window/viewport system
+* [Editor] Drag-and-drop object reference fields in Neuron
 
 ***
 
