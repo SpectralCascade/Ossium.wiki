@@ -1,6 +1,7 @@
 ## In-progress tasks
 * [Editor] Implement fundamental immediate-mode UI elements including:
  - text labels
+ - text fields
  - buttons
  - toggles
  - selection fields (radio buttons)
