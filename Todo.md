@@ -9,6 +9,7 @@
 ***
 
 ## Backlog
+* Make internal API bits static (internal to translation unit) where possible.
 * Write up documentation for engine core.
 * Create a lightweight UI layout system
 * Create some general purpose UI components such as buttons, drop-down lists, text fields etc.
