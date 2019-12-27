@@ -1,5 +1,4 @@
 ## In-progress tasks
-* Create a scene editor for Ossium (initial Code::Blocks project)
 * Integrate the [Nuklear](https://github.com/Immediate-Mode-UI/Nuklear) Immediate-Mode GUI system into the Ossium Editor
 
 ## Main focus
