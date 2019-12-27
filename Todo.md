@@ -1,10 +1,17 @@
 ## In-progress tasks
-* Integrate the [Nuklear](https://github.com/Immediate-Mode-UI/Nuklear) Immediate-Mode GUI system into the Ossium Editor
+* [Editor] Implement fundamental immediate-mode UI elements including:
+ - text labels
+ - buttons
+ - toggles
+ - selection fields (radio buttons)
+ - drop-down lists
+ - horizontal + vertical layout switching
+ - drag-and-drop object reference fields
+ - images
 
 ## Main focus
 * [Editor] Setup menu bar in main window
 * [Editor] Implement dockable window/viewport system
-* [Editor] Wrap Nuklear for use in custom editor windows.
 
 ***
 
