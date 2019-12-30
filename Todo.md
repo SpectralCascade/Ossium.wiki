@@ -9,6 +9,7 @@
  - horizontal + vertical layout switching
 
 ## Main focus
+* Implement input handler for native window events
 * [Editor] Setup menu bar in main window
 * [Editor] Implement dockable window/viewport system
 * [Editor] Drag-and-drop object reference fields in Neuron
