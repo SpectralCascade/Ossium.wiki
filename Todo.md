@@ -1,5 +1,11 @@
 ## In-progress tasks
-* Implement font caching system for faster text rendering.
+* Implement efficient font atlas packing algorithm for TTF fonts to optimise text rendering (can reuse some code from the TexturePacker class I made ages ago).
+
+## Main focus
+* Implement input handler for native window events
+* [Editor] Setup menu bar in main window
+* [Editor] Implement dockable window/viewport system
+* [Editor] Drag-and-drop object reference fields in Neuron
 * [Editor] Implement fundamental immediate-mode UI elements including:
   text labels [DONE],
   text fields [WIP],
@@ -8,12 +14,6 @@
   selection fields (radio buttons),
   drop-down lists,
   horizontal + vertical layout switching [DONE]
-
-## Main focus
-* Implement input handler for native window events
-* [Editor] Setup menu bar in main window
-* [Editor] Implement dockable window/viewport system
-* [Editor] Drag-and-drop object reference fields in Neuron
 
 ***
 
