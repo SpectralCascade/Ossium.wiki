@@ -1,12 +1,13 @@
 ## In-progress tasks
+* Implement font caching system for faster text rendering.
 * [Editor] Implement fundamental immediate-mode UI elements including:
- - text labels
- - text fields
- - buttons
- - toggles
+ - text labels [DONE]
+ - text fields [WIP]
+ - buttons [DONE]
+ - toggles [DONE]
  - selection fields (radio buttons)
  - drop-down lists
- - horizontal + vertical layout switching
+ - horizontal + vertical layout switching [DONE]
 
 ## Main focus
 * Implement input handler for native window events
