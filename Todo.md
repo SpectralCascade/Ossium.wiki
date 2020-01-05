@@ -1,5 +1,5 @@
 ## In-progress tasks
-* Implement efficient font atlas packing algorithm for TTF fonts to optimise text rendering (can reuse some code from the TexturePacker class I made ages ago). _note: implemented using stb_rect_pack but does not support dynamic insert or erase operations._
+* Integrate cute_spritebatch by Randy Gaul https://github.com/RandyGaul/cute_headers (ideal for flexible font support)
 
 ## Main focus
 * Implement input handler for native window events
@@ -18,6 +18,7 @@
 ***
 
 ## Backlog
+* Integrate zip archive asset management, maybe use https://github.com/mattiasgustavsson/libs/blob/master/assetsys.h (also see other single-header libs by Mattias)
 * Make internal API bits static (internal to translation unit) where possible.
 * Write up documentation for engine core.
 * Create a lightweight UI layout system
