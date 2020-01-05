@@ -42,6 +42,7 @@
 * Extend the Logger class such that it can log to a file.
 * Find a way to ensure schemas can work with irregular memory layouts (i.e. such that member offsets always work however complex a class/struct hierarchy may be).
 * Remove DECLARE_ANIMATION and REGISTER_ANIMATION macros, use CRTP instead
+* In future, maybe think about refactoring schemas using something like the visitor pattern and variadic arguments instead of statics? See https://github.com/cbeck88/visit_struct
 
 ***
 
