@@ -1,5 +1,5 @@
 ## In-progress tasks
-* Implement efficient font atlas packing algorithm for TTF fonts to optimise text rendering (can reuse some code from the TexturePacker class I made ages ago). _note: implemented using stb_rect_pack but is not dynamic
+* Implement efficient font atlas packing algorithm for TTF fonts to optimise text rendering (can reuse some code from the TexturePacker class I made ages ago). _note: implemented using stb_rect_pack but does not support dynamic insert or erase operations._
 
 ## Main focus
 * Implement input handler for native window events
