@@ -1,6 +1,5 @@
 ## In-progress tasks
-* Integrate cute_spritebatch by Randy Gaul https://github.com/RandyGaul/cute_headers (ideal for flexible font support)
-
+* Integrate cute_spritebatch by Randy Gaul https://github.com/RandyGaul/cute_headers (ideal for flexible font support) _**or**_ use fontstash which is probably the best thing for the job: https://github.com/memononen/fontstash
 ## Main focus
 * Implement input handler for native window events
 * [Editor] Setup menu bar in main window
