@@ -1,5 +1,5 @@
 ## In-progress tasks
-* Implement a dynamic font atlas system like (fontstash)[https://github.com/memononen/fontstash] but using SDL_ttf instead.
+* Implement a dynamic font atlas system like [fontstash](https://github.com/memononen/fontstash) but using SDL_ttf instead.
 ## Main focus
 * Implement input handler for native window events
 * [Editor] Setup menu bar in main window
