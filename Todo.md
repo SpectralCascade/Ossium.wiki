@@ -1,5 +1,5 @@
 ## In-progress tasks
-* Integrate cute_spritebatch by Randy Gaul https://github.com/RandyGaul/cute_headers (ideal for flexible font support) _**or**_ use fontstash which is probably the best thing for the job: https://github.com/memononen/fontstash
+* Implement a dynamic font atlas system like (fontstash)[https://github.com/memononen/fontstash] but using SDL_ttf instead.
 ## Main focus
 * Implement input handler for native window events
 * [Editor] Setup menu bar in main window
