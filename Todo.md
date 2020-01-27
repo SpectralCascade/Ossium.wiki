@@ -1,6 +1,8 @@
 ## In-progress tasks
 * Add proper font scaling support
 * Implement proper text styling support for fonts
+* Fix advance width of some glyphs e.g. Japanese characters (note: this is dependent on SDL_TTF)
+* Get font kerning to work (note: this is also dependent on SDL_TTF working properly)
 
 ## Main focus
 * Begin work on a basic text renderer
