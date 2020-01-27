@@ -1,6 +1,9 @@
 ## In-progress tasks
-* Implement a dynamic font atlas system like [fontstash](https://github.com/memononen/fontstash) but using SDL_ttf instead.
+* Add proper font scaling support
+* Implement proper text styling support for fonts
+
 ## Main focus
+* Begin work on a basic text renderer
 * Implement input handler for native window events
 * [Editor] Setup menu bar in main window
 * [Editor] Implement dockable window/viewport system
@@ -116,3 +119,4 @@ _Note: I will continue to use SDL_mixer due it's simplicity; true dynamic crossf
 * Implement a rudimentary hierarchy/scene graph for Transforms. Consider making this work in a way that allows for custom structures (e.g. quad trees). _note: implemented via ECS entity tree at present. May refactor this so it has it's own hierarchy in future._
 * Investigate ways to efficiently "fake" [hot-swapping](https://en.wikipedia.org/wiki/Hot_swapping), i.e. without using a dynamic library. _note: will likely compile & run as a separate process via the future editor application._
 * Add support for schema member ~string~ attributes e.g. M("Hidden", string, version_number) which provide meta information about particular members for use in dev tools. _note: rather than strings, I've opted for 32-bit integer enumerated attributes._
+* Implement a dynamic font atlas system like [fontstash](https://github.com/memononen/fontstash) but using SDL_ttf instead.
