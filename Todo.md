@@ -1,7 +1,6 @@
 ## In-progress tasks
 * Add proper font scaling support
 * Implement proper text styling support for fonts
-* Fix advance width of some glyphs e.g. Japanese characters (note: this is dependent on SDL_TTF)
 * Get font kerning to work (note: this is also dependent on SDL_TTF working properly)
 
 ## Main focus
@@ -122,3 +121,4 @@ _Note: I will continue to use SDL_mixer due it's simplicity; true dynamic crossf
 * Investigate ways to efficiently "fake" [hot-swapping](https://en.wikipedia.org/wiki/Hot_swapping), i.e. without using a dynamic library. _note: will likely compile & run as a separate process via the future editor application._
 * Add support for schema member ~string~ attributes e.g. M("Hidden", string, version_number) which provide meta information about particular members for use in dev tools. _note: rather than strings, I've opted for 32-bit integer enumerated attributes._
 * Implement a dynamic font atlas system like [fontstash](https://github.com/memononen/fontstash) but using SDL_ttf instead.
+* Fix advance width of some glyphs e.g. Japanese characters (note: ~this is dependent on SDL_TTF~ i did a bug oopsy)
