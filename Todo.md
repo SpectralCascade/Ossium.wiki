@@ -45,6 +45,7 @@
 * Find a way to ensure schemas can work with irregular memory layouts (i.e. such that member offsets always work however complex a class/struct hierarchy may be).
 * Remove DECLARE_ANIMATION and REGISTER_ANIMATION macros, use CRTP instead
 * In future, maybe think about refactoring schemas using something like the visitor pattern and variadic macro arguments instead of statics? See https://github.com/cbeck88/visit_struct
+* Make sure both big-endian and little-endian systems are supported properly, especially anywhere bitmasks are used
 
 ***
 
