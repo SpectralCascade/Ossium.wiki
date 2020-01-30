@@ -1,7 +1,6 @@
 ## In-progress tasks
 * Add proper font scaling support
 * Implement proper text styling support for fonts
-* Get font kerning to work (note: this is also dependent on SDL_TTF working properly)
 
 ## Main focus
 * Begin work on a basic text renderer
@@ -122,3 +121,5 @@ _Note: I will continue to use SDL_mixer due it's simplicity; true dynamic crossf
 * Add support for schema member ~string~ attributes e.g. M("Hidden", string, version_number) which provide meta information about particular members for use in dev tools. _note: rather than strings, I've opted for 32-bit integer enumerated attributes._
 * Implement a dynamic font atlas system like [fontstash](https://github.com/memononen/fontstash) but using SDL_ttf instead.
 * Fix advance width of some glyphs e.g. Japanese characters (note: ~this is dependent on SDL_TTF~ i did a bug oopsy)
+* Get font kerning to work (note: ~this is also dependent on SDL_TTF working properly~ it turns out that FreeType, which powers SDL_TTF, only supports the old 'kern' table in fonts and not the modern 'GPOS' table - but unfortunately most modern fonts don't provide the old 'kern' table, instead opting for the 'GPOS' table as it provides context-dependent kerning. Apparently there are a couple of libraries like ICU and HarfBuzz that deal with this...) 
+
