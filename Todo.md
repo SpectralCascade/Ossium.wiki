@@ -1,6 +1,7 @@
 ## In-progress tasks
 * Add proper font scaling support
 * Implement proper text styling support for fonts
+* Implement up-scaling support for glyphs that don't fit in a font atlas cell
 
 ## Main focus
 * Begin work on a basic text renderer
