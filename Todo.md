@@ -17,7 +17,7 @@
   selection fields (radio buttons),
   drop-down lists,
   horizontal + vertical layout switching [DONE],
-  slider [WIP]
+  slider [DONE]
 
 ***
 
