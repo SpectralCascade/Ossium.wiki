@@ -1,4 +1,5 @@
 ## In-progress tasks
+* Implement automatic font atlas creation (auto-detect maximum texture size and attempt to use that, see SDL_GetRendererInfo()).
 * Begin work on a basic text renderer
 * Implement input handler for native window events
 * [Editor] Implement fundamental immediate-mode UI elements including:
