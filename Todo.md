@@ -1,5 +1,4 @@
 ## In-progress tasks
-* Add proper font scaling support
 * Implement up-scaling support for glyphs that don't fit in a font atlas cell
 
 ## Main focus
@@ -21,6 +20,7 @@
 ***
 
 ## Backlog
+* Add proper font scaling support (trilinear filtering?)
 * Integrate zip archive asset management, maybe use https://github.com/mattiasgustavsson/libs/blob/master/assetsys.h (also see other single-header libs by Mattias)
 * Make internal API bits static (internal to translation unit) where possible.
 * Write up documentation for engine core.
