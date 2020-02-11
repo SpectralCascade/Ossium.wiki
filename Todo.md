@@ -1,12 +1,6 @@
 ## In-progress tasks
-
-
-## Main focus
 * Begin work on a basic text renderer
 * Implement input handler for native window events
-* [Editor] Setup menu bar in main window
-* [Editor] Implement dockable window/viewport system
-* [Editor] Drag-and-drop object reference fields in Neuron
 * [Editor] Implement fundamental immediate-mode UI elements including:
   text labels [DONE],
   text fields [WIP],
@@ -16,6 +10,11 @@
   drop-down lists,
   horizontal + vertical layout switching [DONE],
   slider [DONE]
+
+## Main focus
+* [Editor] Setup menu bar in main window
+* [Editor] Implement dockable window/viewport system
+* [Editor] Drag-and-drop object reference fields in Neuron
 
 ***
 
