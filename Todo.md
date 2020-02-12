@@ -1,5 +1,4 @@
 ## In-progress tasks
-* Implement automatic font atlas creation (auto-detect maximum texture size and attempt to use that, see SDL_GetRendererInfo()).
 * Begin work on a basic text renderer
 * Implement input handler for native window events
 * [Editor] Implement fundamental immediate-mode UI elements including:
@@ -126,3 +125,4 @@ _Note: I will continue to use SDL_mixer due it's simplicity; true dynamic crossf
 * Get font kerning to work (note: ~this is also dependent on SDL_TTF working properly~ it turns out that FreeType, which powers SDL_TTF, only supports the old 'kern' table in fonts and not the modern 'GPOS' table - but unfortunately most modern fonts don't provide the old 'kern' table, instead opting for the 'GPOS' table as it provides context-dependent kerning. Apparently there are a couple of libraries like ICU and HarfBuzz that deal with this...) 
 * Implement proper text styling support for fonts
 * Implement up-scaling support for glyphs that don't fit in a font atlas cell _note: it's not pretty scaling but it does the job fine_
+* Implement automatic font atlas creation (auto-detect maximum texture size and attempt to use that, see SDL_GetRendererInfo()).
