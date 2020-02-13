@@ -19,6 +19,7 @@
 ***
 
 ## Backlog
+* Optimise resource GUIDs (map guid strings to numerical ids, consider CRC-32 hash)
 * Add proper font scaling support (trilinear filtering?)
 * Integrate zip archive asset management, maybe use https://github.com/mattiasgustavsson/libs/blob/master/assetsys.h (also see other single-header libs by Mattias)
 * Make internal API bits static (internal to translation unit) where possible.
