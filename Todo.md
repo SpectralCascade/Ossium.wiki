@@ -19,6 +19,7 @@
 ***
 
 ## Backlog
+* Implement a proper text layout engine (see HarfBuzz and ICU libraries). This is required for some languages to display properly!
 * Improve usability of SchemaReferable (such that types can be configured for reference mapping)
 * Optimise resource GUIDs (map guid strings to numerical ids, consider CRC-32 hash)
 * Add proper font scaling support (trilinear filtering?)
@@ -124,7 +125,6 @@ _Note: I will continue to use SDL_mixer due it's simplicity; true dynamic crossf
 * Add support for schema member ~string~ attributes e.g. M("Hidden", string, version_number) which provide meta information about particular members for use in dev tools. _note: rather than strings, I've opted for 32-bit integer enumerated attributes._
 * Implement a dynamic font atlas system like [fontstash](https://github.com/memononen/fontstash) but using SDL_ttf instead.
 * Fix advance width of some glyphs e.g. Japanese characters (note: ~this is dependent on SDL_TTF~ i did a bug oopsy)
-* Implement a proper text layout engine (see HarfBuzz and ICU libraries). This is required for some languages to display properly!
 * Implement proper text styling support for fonts
 * Implement up-scaling support for glyphs that don't fit in a font atlas cell _note: it's not pretty scaling but it does the job fine_
 * Implement automatic font atlas creation (auto-detect maximum texture size and attempt to use that, see SDL_GetRendererInfo()).
