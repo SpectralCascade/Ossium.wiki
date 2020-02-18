@@ -1,4 +1,5 @@
 ## In-progress tasks
+* Refactor TextLayout such that it computes layout separately to rendering.
 * [Editor] Implement fundamental immediate-mode UI elements including:
   text labels [DONE],
   text fields [WIP],
@@ -8,7 +9,6 @@
   drop-down lists,
   horizontal + vertical layout switching [DONE],
   slider [DONE]
-* Refactor TextLayout such that it caches layout data.
 * Implement input handler for native window events
 
 ## Main focus
