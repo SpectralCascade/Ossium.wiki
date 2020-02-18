@@ -1,5 +1,4 @@
 ## In-progress tasks
-* Implement input handler for native window events
 * [Editor] Implement fundamental immediate-mode UI elements including:
   text labels [DONE],
   text fields [WIP],
@@ -9,6 +8,8 @@
   drop-down lists,
   horizontal + vertical layout switching [DONE],
   slider [DONE]
+* Refactor TextLayout such that it caches layout data.
+* Implement input handler for native window events
 
 ## Main focus
 * [Editor] Setup menu bar in main window
