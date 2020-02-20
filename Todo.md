@@ -1,4 +1,5 @@
 ## In-progress tasks
+* Refactor Font such that glyphs are not directly coupled to their cached image or the font atlas.
 * Refactor TextLayout such that it computes layout separately to rendering.
 * [Editor] Implement fundamental immediate-mode UI elements including:
   text labels [DONE],
