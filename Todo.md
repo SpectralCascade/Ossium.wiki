@@ -1,4 +1,5 @@
 ## In-progress tasks
+* Major TextLayout refactor, make it extendable (consider custom function pointers) that control the logic instead of embedding it all within the class. The goal is to make text layout simple yet extremely flexible for a variety of text layout use cases.
 * [Editor] Implement fundamental immediate-mode UI elements including:
   text labels [DONE],
   text fields [WIP],
