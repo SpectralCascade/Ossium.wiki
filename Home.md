@@ -6,4 +6,4 @@ This wiki will contain the documentation for Ossium, a bare-bones 2D game engine
 
 Development of Ossium has only just started - as such the documentation has yet to take form.
 However, the header files should contain sufficient comments to get the general idea of what each function,
-class and method is for. Most recently, I've started work on Neuron, a rough immediate-mode GUI system so that I can create a simple scene editor for Ossium.
+class and method is for. Most recently, I've created a Font system for dynamically but efficiently rendering individual glyphs, built on top of SDL_TTF.
