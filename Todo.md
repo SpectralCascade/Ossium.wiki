@@ -1,5 +1,4 @@
 ## In-progress tasks
-* Refactor TextLayout such that it computes layout separately to rendering.
 * [Editor] Implement fundamental immediate-mode UI elements including:
   text labels [DONE],
   text fields [WIP],
@@ -130,3 +129,4 @@ _Note: I will continue to use SDL_mixer due it's simplicity; true dynamic crossf
 * Implement automatic font atlas creation (auto-detect maximum texture size and attempt to use that, see SDL_GetRendererInfo()).
 * Begin work on a basic text renderer
 * Refactor Font such that glyphs are not directly coupled to their cached image or the font atlas.
+* Refactor TextLayout such that it computes layout separately to rendering.
