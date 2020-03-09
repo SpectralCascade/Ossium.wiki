@@ -12,6 +12,7 @@
 * Implement input handler for native window events
 
 ## Main focus
+* Implement data structures for linear transformations
 * [Editor] Setup menu bar in main window
 * [Editor] Implement dockable window/viewport system
 * [Editor] Drag-and-drop object reference fields in Neuron
