@@ -1,5 +1,4 @@
 ## In-progress tasks
-* Major TextLayout refactor, make it extendable (consider custom function pointers) that control the logic instead of embedding it all within the class. The goal is to make text layout simple yet extremely flexible for a variety of text layout use cases.
 * [Editor] Implement fundamental immediate-mode UI elements including:
   text labels [DONE],
   text fields [WIP],
@@ -133,3 +132,4 @@ _Note: I will continue to use SDL_mixer due it's simplicity; true dynamic crossf
 * Begin work on a basic text renderer
 * Refactor Font such that glyphs are not directly coupled to their cached image or the font atlas.
 * Refactor TextLayout such that it computes layout separately to rendering.
+* Major TextLayout refactor~, make it extendable (consider custom function pointers) that control the logic instead of embedding it all within the class. The goal is to make text layout simple yet extremely flexible for a variety of text layout use cases.~ _TextLayout has been refactored so the code is a bit nicer, but it's feature set will remain limited to what I've hardcoded for now. Maybe I'll revisit this when implementing a localisation system._
