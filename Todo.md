@@ -8,7 +8,7 @@
   drop-down lists,
   horizontal + vertical layout switching [DONE],
   slider [DONE]
-* Refactor keyboard to utilise scancodes instead of keycodes.
+* Add support for handling scancodes rather than keycodes for keyboard input handling
 * Implement input handler for native window events
 
 ## Main focus
