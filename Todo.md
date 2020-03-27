@@ -8,7 +8,7 @@
   drop-down lists,
   horizontal + vertical layout switching [DONE],
   slider [DONE]
-* Add support for handling scancodes rather than keycodes for keyboard input handling
+* Add support for handling scancodes in addition to keycodes for keyboard input handling
 * Implement input handler for native window events
 
 ## Main focus
