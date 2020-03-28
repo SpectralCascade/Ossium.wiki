@@ -12,6 +12,7 @@
 * Implement input handler for native window events
 
 ## Main focus
+* Improve text fields by supporting copy, cut and paste along with highlighting.
 * Refactor TextInputHandler such that it should _not_ be a type of InputHandler but a specialised input type that should be cached for each text input field, and get rid of the SetText() method which is highly inefficient to use.
 * Implement data structures for linear transformations
 * [Editor] Setup menu bar in main window
