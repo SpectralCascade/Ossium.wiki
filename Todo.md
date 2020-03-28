@@ -15,6 +15,7 @@
 * Scroll bars for NeuronGUI windows and layout elements.
 * Improve text fields by supporting copy, cut and paste along with highlighting. Also add support for newlines!
 * Refactor TextInputHandler such that it should _not_ be a type of InputHandler but a specialised input type that should be cached for each text input field, and get rid of the SetText() method which is highly inefficient to use.
+* Improve NeuronGUI slider input (take input control until mouse release, this functionality is also needed for dropdowns).
 * Implement data structures for linear transformations
 * [Editor] Setup menu bar in main window
 * [Editor] Implement dockable window/viewport system
