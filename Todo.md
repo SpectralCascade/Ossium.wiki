@@ -1,11 +1,11 @@
 ## In-progress tasks
 * [Editor] Implement fundamental immediate-mode UI elements including:
   text labels [DONE],
-  text fields [WIP],
+  text fields [DONE _(to an extent - see improvements task under main focus)_],
   buttons [DONE],
   toggles [DONE],
-  selection fields (radio buttons),
-  drop-down lists,
+  selection fields (radio buttons) [PENDING],
+  drop-down lists [WIP],
   horizontal + vertical layout switching [DONE],
   slider [DONE]
 * Add support for handling scancodes in addition to keycodes for keyboard input handling
