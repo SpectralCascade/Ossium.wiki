@@ -1,29 +1,32 @@
 ## In-progress tasks
+
+## Main focus
+* Implement input handler for native window events
+* Fix issue#14
+* [Editor] Setup menu bar in main window
+* [Editor] Implement dockable window/viewport system
+* [Editor] Drag-and-drop object reference fields in Neuron
+
+## Backlog - Top Priority
 * [Editor] Implement fundamental immediate-mode UI elements including:
   text labels [DONE],
   text fields [DONE _(to an extent - see improvements task under main focus)_],
   buttons [DONE],
   toggles [DONE],
   selection fields (radio buttons) [PENDING],
-  drop-down lists [WIP],
+  drop-down lists [PENDING],
   horizontal + vertical layout switching [DONE],
   slider [DONE]
-* Add support for handling scancodes in addition to keycodes for keyboard input handling
-* Implement input handler for native window events
-
-## Main focus
 * Scroll bars for NeuronGUI windows and layout elements.
 * Improve text fields by supporting copy, cut and paste along with highlighting. Also add support for newlines!
 * Refactor TextInputHandler such that it should _not_ be a type of InputHandler but a specialised input type that should be cached for each text input field, and get rid of the SetText() method which is highly inefficient to use.
 * Improve NeuronGUI slider input (take input control until mouse release, this functionality is also needed for dropdowns).
-* Implement data structures for linear transformations
-* [Editor] Setup menu bar in main window
-* [Editor] Implement dockable window/viewport system
-* [Editor] Drag-and-drop object reference fields in Neuron
+* Add support for handling scancodes in addition to keycodes for keyboard input handling
 
 ***
 
-## Backlog
+## Backlog - Low Priority
+* Implement data structures for linear transformations
 * Minor refactor of logging system (maybe rename Logger to Log, also consider scrapping EngineLog() and just making methods static? Will need to consider how to allow for separate logging 'channels' however). Also implement a Log::Once() method such that recurring messages are not logged (handy for debugging).
 * Implement a proper text layout engine (see HarfBuzz and ICU libraries). This is required for some languages to display properly!
 * Improve usability of SchemaReferable (such that types can be configured for reference mapping)
