@@ -1,11 +1,11 @@
 ## In-progress tasks
-
-## Main focus
 * Implement input handler for native window events
 * Fix issue#14
+
+## Main focus
 * [Editor] Setup menu bar in main window
 * [Editor] Implement dockable window/viewport system
-* [Editor] Drag-and-drop object reference fields in Neuron
+* [Editor] Drag-and-drop object reference fields in NeuronGUI
 
 ## Backlog - Top Priority
 * [Editor] Implement fundamental immediate-mode UI elements including:
