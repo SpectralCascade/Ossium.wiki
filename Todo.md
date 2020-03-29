@@ -1,8 +1,8 @@
 ## In-progress tasks
+* [Editor] Implement dockable window/viewport system
 
 ## Main focus
 * [Editor] Setup menu bar in main window
-* [Editor] Implement dockable window/viewport system
 * [Editor] Drag-and-drop object reference fields in NeuronGUI
 
 ## Backlog - Top Priority
