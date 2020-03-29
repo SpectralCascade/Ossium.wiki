@@ -1,5 +1,4 @@
 ## In-progress tasks
-* Implement input handler for native window events
 
 ## Main focus
 * [Editor] Setup menu bar in main window
@@ -141,3 +140,4 @@ _Note: I will continue to use SDL_mixer due it's simplicity; true dynamic crossf
 * Refactor TextLayout such that it computes layout separately to rendering.
 * Major TextLayout refactor, ~make it extendable (consider custom function pointers) that control the logic instead of embedding it all within the class. The goal is to make text layout simple yet extremely flexible for a variety of text layout use cases.~ _TextLayout has been refactored so the code is a bit nicer, but it's feature set will remain limited to what I've hardcoded for now. Maybe I'll revisit this when implementing a localisation system._
 * Fix issue#14 _note: lazy fix was to use OpenGL instead of Direct3D_
+* Implement input handler for native window events
