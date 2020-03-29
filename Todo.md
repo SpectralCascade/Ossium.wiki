@@ -24,6 +24,7 @@
 ***
 
 ## Backlog - Low Priority
+* Implement NeuronGUI theme customisation
 * Implement data structures for linear transformations
 * Minor refactor of logging system (maybe rename Logger to Log, also consider scrapping EngineLog() and just making methods static? Will need to consider how to allow for separate logging 'channels' however). Also implement a Log::Once() method such that recurring messages are not logged (handy for debugging).
 * Implement a proper text layout engine (see HarfBuzz and ICU libraries). This is required for some languages to display properly!
