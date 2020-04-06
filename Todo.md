@@ -6,6 +6,7 @@
 * [Editor] Drag-and-drop object reference fields in NeuronGUI
 
 ## Backlog - Top Priority
+* Refactor Font such that it doesn't rely on a single renderer instance (build atlas directly in memory instead using surfaces). This is necessary to support multiple renderers (e.g. multiple viewports, multiple windows).
 * [Editor] Implement fundamental immediate-mode UI elements including:
   text labels [DONE],
   text fields [DONE _(to an extent - see improvements task under main focus)_],
