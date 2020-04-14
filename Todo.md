@@ -1,5 +1,6 @@
 ## In-progress tasks
 * Refactor Font such that it doesn't rely on a single renderer instance (build atlas directly in memory instead using surfaces). This is necessary to support multiple renderers (e.g. multiple viewports, multiple windows).
+* Refactor Image and Renderer such that Image controls only a single software surface, while the Renderer controls all GPU textures.
 * [Editor] Implement dockable window/viewport system
 
 ## Main focus
