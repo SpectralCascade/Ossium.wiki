@@ -1,5 +1,4 @@
 ## In-progress tasks
-* Refactor Font such that it doesn't rely on a single renderer instance (build atlas directly in memory instead using surfaces). This is necessary to support multiple renderers (e.g. multiple viewports, multiple windows).
 * Refactor Image and Renderer such that Image controls only a single software surface, while the Renderer controls all GPU textures.
 * [Editor] Implement dockable window/viewport system
 
@@ -144,3 +143,4 @@ _Note: I will continue to use SDL_mixer due it's simplicity; true dynamic crossf
 * Major TextLayout refactor, ~make it extendable (consider custom function pointers) that control the logic instead of embedding it all within the class. The goal is to make text layout simple yet extremely flexible for a variety of text layout use cases.~ _TextLayout has been refactored so the code is a bit nicer, but it's feature set will remain limited to what I've hardcoded for now. Maybe I'll revisit this when implementing a localisation system._
 * Fix issue#14 _note: lazy fix was to use OpenGL instead of Direct3D_
 * Implement input handler for native window events
+* Refactor Font such that it doesn't rely on a single renderer instance (build atlas directly in memory instead using surfaces). This is necessary to support multiple renderers (e.g. multiple viewports, multiple windows).
