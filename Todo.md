@@ -1,4 +1,5 @@
 ## In-progress tasks
+* [Editor] Implement resizable editor window panels (using a single renderer/viewport).
 
 ## Main focus
 * [Editor] Setup menu bar in main window
