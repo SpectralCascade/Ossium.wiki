@@ -1,5 +1,4 @@
 ## In-progress tasks
-* Refactor Image and Renderer such that Image controls only a single software surface, while the Renderer controls all GPU textures.
 * [Editor] Implement dockable window/viewport system
 
 ## Main focus
@@ -25,6 +24,7 @@
 ***
 
 ## Backlog - Low Priority
+* ~Refactor Image and Renderer such that Image controls only a single software surface, while the Renderer controls all GPU textures.~ SDL 2 doesn't support shared textures across renderers natively, so I will revisit this in future; I will likely integrate OpenGL in future so I can support multiple renderers properly.
 * Implement NeuronGUI theme customisation
 * Implement data structures for linear transformations
 * Minor refactor of logging system (maybe rename Logger to Log, also consider scrapping EngineLog() and just making methods static? Will need to consider how to allow for separate logging 'channels' however). Also implement a Log::Once() method such that recurring messages are not logged (handy for debugging).
