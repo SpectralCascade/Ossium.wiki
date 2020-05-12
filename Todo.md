@@ -1,4 +1,5 @@
 ## In-progress tasks
+* Refactor InputContext such that multiple actions can be bound to the same ident.
 * Implement a more generic Tree type that accepts custom node types
 * Implement a dynamic TreeLayout for rectangles
 * [Editor] Implement resizable editor window panels (using a single renderer/viewport).
