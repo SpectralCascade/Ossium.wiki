@@ -1,5 +1,4 @@
 ## In-progress tasks
-* Implement a more generic Tree type that accepts custom node types
 * Implement a dynamic TreeLayout for rectangles
 * [Editor] Implement resizable editor window panels (using a single renderer/viewport).
 
@@ -61,6 +60,7 @@
 * Remove DECLARE_ANIMATION and REGISTER_ANIMATION macros, use CRTP instead
 * In future, maybe think about refactoring schemas using something like the visitor pattern and variadic macro arguments instead of statics? See https://github.com/cbeck88/visit_struct
 * Make sure both big-endian and little-endian systems are supported properly, especially anywhere bitmasks are used
+* Implement a more generic Tree type that accepts custom node types
 
 ***
 
