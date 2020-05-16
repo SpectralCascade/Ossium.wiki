@@ -7,6 +7,7 @@
 * [Editor] Drag-and-drop object reference fields in NeuronGUI
 
 ## Backlog - Top Priority
+* [Editor] Context menu (use a borderless window)
 * [Editor] Implement fundamental immediate-mode UI elements including:
   text labels [DONE],
   text fields [DONE _(to an extent - see improvements task under main focus)_],
