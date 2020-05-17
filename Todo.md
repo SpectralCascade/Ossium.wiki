@@ -1,5 +1,4 @@
 ## In-progress tasks
-* Implement a dynamic TreeLayout for rectangles
 * [Editor] Implement resizable editor window panels (using a single renderer/viewport).
 
 ## Main focus
