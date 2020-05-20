@@ -1,5 +1,6 @@
 ## In-progress tasks
 * [Editor] Implement resizable editor window panels (using a single renderer/viewport).
+* [Editor] Fix issue where clicking in the window while it is not in focus discards the input event.
 
 ## Main focus
 * [Editor] Setup menu bar in main window
