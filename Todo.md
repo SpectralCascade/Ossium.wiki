@@ -20,7 +20,6 @@
 * Scroll bars for NeuronGUI windows and layout elements.
 * Improve text fields by supporting copy, cut and paste along with highlighting. Also add support for newlines!
 * Refactor TextInputHandler such that it should _not_ be a type of InputHandler but a specialised input type that should be cached for each text input field, and get rid of the SetText() method which is highly inefficient to use.
-* Improve NeuronGUI slider input (take input control until mouse release, this functionality is also needed for dropdowns).
 * Add support for handling scancodes in addition to keycodes for keyboard input handling
 
 ***
@@ -148,3 +147,4 @@ _Note: I will continue to use SDL_mixer due it's simplicity; true dynamic crossf
 * Fix issue#14 _note: lazy fix was to use OpenGL instead of Direct3D_
 * ~Implement input handler for native window events~ REVERTED; it's better to use callbacks as that allows for multiple listeners.
 * Refactor Font such that it doesn't rely on a single renderer instance (build atlas directly in memory instead using surfaces). This is necessary to support multiple renderers (e.g. multiple viewports, multiple windows).
+* Improve NeuronGUI slider input (take input control until mouse release, this functionality is also needed for dropdowns).
