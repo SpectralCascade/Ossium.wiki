@@ -1,5 +1,4 @@
 ## In-progress tasks
-* [Editor] Implement resizable editor window panels (using a single renderer/viewport).
 * [Editor] Fix issue where clicking in the window while it is not in focus discards the input event.
 
 ## Main focus
@@ -148,3 +147,4 @@ _Note: I will continue to use SDL_mixer due it's simplicity; true dynamic crossf
 * ~Implement input handler for native window events~ REVERTED; it's better to use callbacks as that allows for multiple listeners.
 * Refactor Font such that it doesn't rely on a single renderer instance (build atlas directly in memory instead using surfaces). This is necessary to support multiple renderers (e.g. multiple viewports, multiple windows).
 * Improve NeuronGUI slider input (take input control until mouse release, this functionality is also needed for dropdowns).
+* [Editor] Implement resizable editor window panels (using a single renderer/viewport).
