@@ -1,12 +1,11 @@
 ## In-progress tasks
-* [Editor] Fix issue where clicking in the window while it is not in focus discards the input event.
+* [Editor] Setup menu bar in main window
+* [Editor] Context menu (use a borderless window)
 
 ## Main focus
-* [Editor] Setup menu bar in main window
 * [Editor] Drag-and-drop object reference fields in NeuronGUI
 
 ## Backlog - Top Priority
-* [Editor] Context menu (use a borderless window)
 * [Editor] Implement fundamental immediate-mode UI elements including:
   text labels [DONE],
   text fields [DONE _(to an extent - see improvements task under main focus)_],
@@ -148,3 +147,4 @@ _Note: I will continue to use SDL_mixer due it's simplicity; true dynamic crossf
 * Refactor Font such that it doesn't rely on a single renderer instance (build atlas directly in memory instead using surfaces). This is necessary to support multiple renderers (e.g. multiple viewports, multiple windows).
 * Improve NeuronGUI slider input (take input control until mouse release, this functionality is also needed for dropdowns).
 * [Editor] Implement resizable editor window panels (using a single renderer/viewport).
+* [Editor] Fix issue where clicking in the window while it is not in focus discards the input event.
