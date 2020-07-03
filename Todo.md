@@ -1,6 +1,5 @@
 ## In-progress tasks
 * [Editor] Setup menu bar in main window
-* [Editor] Context menu (use a borderless window)
 
 ## Main focus
 * [Editor] Drag-and-drop object reference fields in NeuronGUI
@@ -148,3 +147,4 @@ _Note: I will continue to use SDL_mixer due it's simplicity; true dynamic crossf
 * Improve NeuronGUI slider input (take input control until mouse release, this functionality is also needed for dropdowns).
 * [Editor] Implement resizable editor window panels (using a single renderer/viewport).
 * [Editor] Fix issue where clicking in the window while it is not in focus discards the input event.
+* [Editor] Context menu (use a borderless window)
