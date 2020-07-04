@@ -3,7 +3,6 @@
 
 ## Main focus
 * [Editor] Drag-and-drop object reference fields in NeuronGUI
-* Rename ALL files in camel-case (remember to rename the includes too!)
 
 ## Backlog - Top Priority
 * [Editor] Implement fundamental immediate-mode UI elements including:
@@ -60,6 +59,7 @@
 * In future, maybe think about refactoring schemas using something like the visitor pattern and variadic macro arguments instead of statics? See https://github.com/cbeck88/visit_struct
 * Make sure both big-endian and little-endian systems are supported properly, especially anywhere bitmasks are used
 * Implement a more generic Tree type that accepts custom node types
+* Rename ALL files in camel-case (remember to rename the includes too!)
 
 ***
 
