@@ -3,6 +3,7 @@
 
 ## Main focus
 * [Editor] Drag-and-drop object reference fields in NeuronGUI
+* Rename ALL files in camel-case (remember to rename the includes too!)
 
 ## Backlog - Top Priority
 * [Editor] Implement fundamental immediate-mode UI elements including:
