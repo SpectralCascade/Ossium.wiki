@@ -48,7 +48,6 @@
 * Refactor: reduce the number of necessary macros in favor of templates where possible.
 * JSON file streaming support.
 * Basic localisation system for strings and OSS_Text (explore Unicode support), probably using CSV files
-* Implement a text rendering subsystem to optimise text drawing (if we draw the same text multiple times, we shouldn't create a texture for each individual instance where we use it. In fact, we could optimise this further by not rendering coloured text, instead rendering text in white and then colour modulating the texture as necessary).
 * Deprecate current Finite State Machine code, replace it with a better system.
 * ~Implement generic colliders~ Integrate the Box2D physics engine into Ossium (static linking has been setup now)
 * Implement a global crash handler (see std::signal() and std::set_terminate(); beware of multi-threaded signal handling!).
@@ -150,3 +149,4 @@ _Note: I will continue to use SDL_mixer due it's simplicity; true dynamic crossf
 * [Editor] Implement resizable editor window panels (using a single renderer/viewport).
 * [Editor] Fix issue where clicking in the window while it is not in focus discards the input event.
 * [Editor] Context menu (use a borderless window)
+* Implement a text rendering subsystem to optimise text drawing (if we draw the same text multiple times, we shouldn't create a texture for each individual instance where we use it. In fact, we could optimise this further by not rendering coloured text, instead rendering text in white and then colour modulating the texture as necessary). _note: this was implemented as the font rendering system_
