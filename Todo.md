@@ -1,19 +1,19 @@
 ## In-progress tasks
 * [Editor] Setup menu bar in main window
-
-## Main focus
 * [Editor] Drag-and-drop object reference fields in NeuronGUI
 
-## Backlog - Top Priority
+## Main focus
 * [Editor] Implement fundamental immediate-mode UI elements including:
   text labels [DONE],
   text fields [DONE _(to an extent - see improvements task under main focus)_],
   buttons [DONE],
   toggles [DONE],
   selection fields (radio buttons) [PENDING],
-  drop-down lists [PENDING],
+  drop-down lists [WIP],
   horizontal + vertical layout switching [DONE],
   slider [DONE]
+
+## Backlog - Top Priority
 * Scroll bars for NeuronGUI windows and layout elements.
 * Improve text fields by supporting copy, cut and paste along with highlighting. Also add support for newlines!
 * Make context menus scrollable if they contain too many options to fit on screen.
