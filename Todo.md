@@ -1,5 +1,4 @@
 ## In-progress tasks
-* [Editor] Setup menu bar in main window
 * [Editor] Drag-and-drop object reference fields in NeuronGUI
 
 ## Main focus
@@ -150,3 +149,4 @@ _Note: I will continue to use SDL_mixer due it's simplicity; true dynamic crossf
 * [Editor] Fix issue where clicking in the window while it is not in focus discards the input event.
 * [Editor] Context menu (use a borderless window)
 * Implement a text rendering subsystem to optimise text drawing (if we draw the same text multiple times, we shouldn't create a texture for each individual instance where we use it. In fact, we could optimise this further by not rendering coloured text, instead rendering text in white and then colour modulating the texture as necessary). _note: this was implemented as the font rendering system_
+* [Editor] Setup menu bar in main window
