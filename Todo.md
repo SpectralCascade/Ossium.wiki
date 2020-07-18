@@ -1,16 +1,16 @@
 ## In-progress tasks
-* [Editor] Drag-and-drop object reference fields in NeuronGUI
-
-## Main focus
 * [Editor] Implement fundamental immediate-mode UI elements including:
   text labels [DONE],
   text fields [DONE _(to an extent - see improvements task under main focus)_],
   buttons [DONE],
   toggles [DONE],
-  selection fields (radio buttons) [PENDING],
+  ~selection fields (radio buttons)~ [SCRAPPED],
   drop-down lists [WIP],
   horizontal + vertical layout switching [DONE],
   slider [DONE]
+
+## Main focus
+* [Editor] Drag-and-drop object reference fields
 
 ## Backlog - Top Priority
 * Scroll bars for NeuronGUI windows and layout elements.
