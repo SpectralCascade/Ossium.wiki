@@ -1,16 +1,8 @@
 ## In-progress tasks
-* Make game engine lambda-safe (i.e. double check everywhere I casually capture everything by reference)
-* [Editor] Implement fundamental immediate-mode UI elements including:
-  text labels [DONE],
-  text fields [DONE _(to an extent - see improvements task under main focus)_],
-  buttons [DONE],
-  toggles [DONE],
-  ~selection fields (radio buttons)~ [SCRAPPED],
-  drop-down lists [WIP],
-  horizontal + vertical layout switching [DONE],
-  slider [DONE]
+* [Editor] Fix issues with window layout resizing
 
 ## Main focus
+* [Editor] Setup entity hierarchy view
 * [Editor] Drag-and-drop object reference fields
 
 ## Backlog - Top Priority
@@ -19,6 +11,7 @@
 * Make context menus scrollable if they contain too many options to fit on screen.
 * Refactor TextInputHandler such that it should _not_ be a type of InputHandler but a specialised input type that should be cached for each text input field, and get rid of the SetText() method which is highly inefficient to use.
 * Add support for handling scancodes in addition to keycodes for keyboard input handling
+* Implement a proper transform matrix tree for the ECS
 
 ***
 
@@ -151,3 +144,14 @@ _Note: I will continue to use SDL_mixer due it's simplicity; true dynamic crossf
 * [Editor] Context menu (use a borderless window)
 * Implement a text rendering subsystem to optimise text drawing (if we draw the same text multiple times, we shouldn't create a texture for each individual instance where we use it. In fact, we could optimise this further by not rendering coloured text, instead rendering text in white and then colour modulating the texture as necessary). _note: this was implemented as the font rendering system_
 * [Editor] Setup menu bar in main window
+* Make game engine lambda-safe (i.e. double check everywhere I casually capture everything by reference)
+* [Editor] Implement fundamental immediate-mode UI elements including:
+  text labels [DONE],
+  text fields [DONE _(to an extent - see improvements task under main focus)_],
+  buttons [DONE],
+  toggles [DONE],
+  ~selection fields (radio buttons)~ [SCRAPPED],
+  drop-down lists [DONE],
+  horizontal + vertical layout switching [DONE],
+  slider [DONE]
+
