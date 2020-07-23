@@ -1,4 +1,5 @@
 ## In-progress tasks
+* Make game engine lambda-safe (i.e. double check everywhere I casually capture everything by reference)
 * [Editor] Implement fundamental immediate-mode UI elements including:
   text labels [DONE],
   text fields [DONE _(to an extent - see improvements task under main focus)_],
