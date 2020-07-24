@@ -6,6 +6,7 @@
 * [Editor] Drag-and-drop object reference fields
 
 ## Backlog - Top Priority
+* Serialise the entity tree of a scene as a JSON array such that order is maintained.
 * Scroll bars for NeuronGUI windows and layout elements.
 * Improve text fields by supporting copy, cut and paste along with highlighting. Also add support for newlines!
 * Make context menus scrollable if they contain too many options to fit on screen.
