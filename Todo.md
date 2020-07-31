@@ -1,11 +1,12 @@
 ## In-progress tasks
-* [Editor] Fix issues with window layout resizing
+* [Editor] Setup entity hierarchy view
 
 ## Main focus
-* [Editor] Setup entity hierarchy view
 * [Editor] Drag-and-drop object reference fields
 
 ## Backlog - Top Priority
+* [Editor] Fix issues with window layout resizing
+* [Editor] Make editor windows, EditorLayout and EditorController serializable
 * Serialise the entity tree of a scene as a JSON array such that order is maintained.
 * Scroll bars for NeuronGUI windows and layout elements.
 * Improve text fields by supporting copy, cut and paste along with highlighting. Also add support for newlines!
