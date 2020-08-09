@@ -3,6 +3,8 @@
 
 ## Main focus
 * [Editor] Drag-and-drop object reference fields
+* Refactor the ECS - heavily simplify and optimise scenes
+* Implement a proper transform matrix tree for the ECS
 
 ## Backlog - Top Priority
 * [Editor] Fix issues with window layout resizing
@@ -13,7 +15,6 @@
 * Make context menus scrollable if they contain too many options to fit on screen.
 * Refactor TextInputHandler such that it should _not_ be a type of InputHandler but a specialised input type that should be cached for each text input field, and get rid of the SetText() method which is highly inefficient to use.
 * Add support for handling scancodes in addition to keycodes for keyboard input handling
-* Implement a proper transform matrix tree for the ECS
 
 ***
 
