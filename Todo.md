@@ -1,4 +1,5 @@
 ## In-progress tasks
+* Custom schema property serialization (basically allowing custom equivalents to the standard ToString() methods but can be used for any purpose, e.g. custom GUI representation of a property)
 * [Editor] Setup entity hierarchy view
 
 ## Main focus
