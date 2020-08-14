@@ -1,5 +1,5 @@
 ## In-progress tasks
-* Custom schema property serialization (basically allowing custom equivalents to the standard ToString() methods but can be used for any purpose, e.g. custom GUI representation of a property)
+* Setup reference counting in resource controller (for automatically destroying resource when no longer in use)
 * [Editor] Setup entity hierarchy view
 
 ## Main focus
@@ -158,4 +158,4 @@ _Note: I will continue to use SDL_mixer due it's simplicity; true dynamic crossf
   drop-down lists [DONE],
   horizontal + vertical layout switching [DONE],
   slider [DONE]
-
+* Custom schema property serialization (basically allowing custom equivalents to the standard ToString() methods but can be used for any purpose, e.g. custom GUI representation of a property)
