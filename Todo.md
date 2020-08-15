@@ -1,8 +1,10 @@
 ## In-progress tasks
-* Setup reference counting in resource controller (for automatically destroying resource when no longer in use)
+* Generate codeblocks project file when creating an Ossium project, or even combine them.
+* Implement relative file paths
 * [Editor] Setup entity hierarchy view
 
 ## Main focus
+* Setup reference counting in resource controller (for automatically destroying resource when no longer in use)
 * [Editor] Drag-and-drop object reference fields
 * Refactor the ECS - heavily simplify and optimise scenes
 * Implement a proper transform matrix tree for the ECS
