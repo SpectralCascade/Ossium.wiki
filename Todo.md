@@ -1,4 +1,5 @@
 ## In-progress tasks
+* Add b2Fixture to colliders; these will only be instantiated in a physics body is attached to the same entity.
 * Generate codeblocks project file when creating an Ossium project, or even combine them.
 * Implement relative file paths
 * [Editor] Setup entity hierarchy view
