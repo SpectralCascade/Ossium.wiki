@@ -1,5 +1,4 @@
 ## In-progress tasks
-* Add virtual component method that is exclusively called in editor only when manual changes are made to the component.
 * Add b2Fixture to colliders; these will only be instantiated in a physics body is attached to the same entity.
 * Generate codeblocks project file when creating an Ossium project, or even combine them.
 * Implement relative file paths
@@ -163,3 +162,4 @@ _Note: I will continue to use SDL_mixer due it's simplicity; true dynamic crossf
   horizontal + vertical layout switching [DONE],
   slider [DONE]
 * Custom schema property serialization (basically allowing custom equivalents to the standard ToString() methods but can be used for any purpose, e.g. custom GUI representation of a property)
+* Add virtual component method that is exclusively called in editor only when manual changes are made to the component.
