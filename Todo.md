@@ -1,6 +1,5 @@
 ## In-progress tasks
-* Add b2Fixture to colliders; these will only be instantiated in a physics body is attached to the same entity.
-* Generate codeblocks project file when creating an Ossium project, or even combine them.
+* Add support for ordered JSON and ordered entity tree serialisation
 * Implement relative file paths
 * [Editor] Setup entity hierarchy view
 
@@ -9,10 +8,12 @@
 * [Editor] Drag-and-drop object reference fields
 * Refactor the ECS - heavily simplify and optimise scenes
 * Implement a proper transform matrix tree for the ECS
+* Add b2Fixture to colliders; these will only be instantiated in a physics body is attached to the same entity.
 
 ## Backlog - Top Priority
 * [Editor] Fix issues with window layout resizing
 * [Editor] Make editor windows, EditorLayout and EditorController serializable
+* Generate codeblocks project file when creating an Ossium project, or even combine them.
 * Serialise the entity tree of a scene as a JSON array such that order is maintained.
 * Scroll bars for NeuronGUI windows and layout elements.
 * Improve text fields by supporting copy, cut and paste along with highlighting. Also add support for newlines!
@@ -25,7 +26,7 @@
 ## Backlog - Low Priority
 * ~Refactor Image and Renderer such that Image controls only a single software surface, while the Renderer controls all GPU textures.~ SDL 2 doesn't support shared textures across renderers natively, so I will revisit this in future; I will likely integrate OpenGL in future so I can support multiple renderers properly.
 * ~[Editor] Implement dockable window/viewport system~ This is on hold until I solve the problem of sharing textures between renderers (see above task). For now I'm just gonna try and implement resizable panels or something, but not support multiple renderers or windows.
-* Implement NeuronGUI theme customisation
+* [Editor] Implement theme customisation
 * Implement data structures for linear transformations
 * Minor refactor of logging system (maybe rename Logger to Log, also consider scrapping EngineLog() and just making methods static? Will need to consider how to allow for separate logging 'channels' however). Also implement a Log::Once() method such that recurring messages are not logged (handy for debugging).
 * Implement a proper text layout engine (see HarfBuzz and ICU libraries). This is required for some languages to display properly!
@@ -35,7 +36,6 @@
 * Integrate zip archive asset management, maybe use https://github.com/mattiasgustavsson/libs/blob/master/assetsys.h (also see other single-header libs by Mattias)
 * Make internal API bits static (internal to translation unit) where possible.
 * Write up documentation for engine core.
-* Create a lightweight UI layout system
 * Create some general purpose UI components such as buttons, drop-down lists, text fields etc.
 * Add rudimentary performance profiling support, i.e. time how long certain function calls take (like rendering).
 * Consider implementing handles as an alternative to pointers (potentially wrapped in a helper class) for object references.
@@ -58,7 +58,7 @@
 * In future, maybe think about refactoring schemas using something like the visitor pattern and variadic macro arguments instead of statics? See https://github.com/cbeck88/visit_struct
 * Make sure both big-endian and little-endian systems are supported properly, especially anywhere bitmasks are used
 * Implement a more generic Tree type that accepts custom node types
-* Rename ALL files in camel-case (remember to rename the includes too!)
+* Rename ALL files in pascal-case (remember to rename the includes too!)
 
 ***
 
@@ -163,3 +163,4 @@ _Note: I will continue to use SDL_mixer due it's simplicity; true dynamic crossf
   slider [DONE]
 * Custom schema property serialization (basically allowing custom equivalents to the standard ToString() methods but can be used for any purpose, e.g. custom GUI representation of a property)
 * Add virtual component method that is exclusively called in editor only when manual changes are made to the component.
+* Create a lightweight UI layout system
