@@ -1,9 +1,10 @@
 ## In-progress tasks
+
+## Main focus
+* Add logic to ensure inactive and disabled InteractiveGUI components (via InputGUI) do not handle input events.
 * Add support for ordered JSON and ordered entity tree serialisation
 * Implement relative file paths
 * [Editor] Setup entity hierarchy view
-
-## Main focus
 * Setup reference counting in resource controller (for automatically destroying resource when no longer in use)
 * [Editor] Drag-and-drop object reference fields
 * Refactor the ECS - heavily simplify and optimise scenes
