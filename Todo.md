@@ -16,7 +16,6 @@
 * [Editor] Make editor windows, EditorLayout and EditorController serializable
 * Generate codeblocks project file when creating an Ossium project, or even combine them.
 * Serialise the entity tree of a scene as a JSON array such that order is maintained.
-* Scroll bars for NeuronGUI windows and layout elements.
 * Improve text fields by supporting copy, cut and paste along with highlighting. Also add support for newlines!
 * Make context menus scrollable if they contain too many options to fit on screen.
 * Refactor TextInputHandler such that it should _not_ be a type of InputHandler but a specialised input type that should be cached for each text input field, and get rid of the SetText() method which is highly inefficient to use.
@@ -165,3 +164,4 @@ _Note: I will continue to use SDL_mixer due it's simplicity; true dynamic crossf
 * Custom schema property serialization (basically allowing custom equivalents to the standard ToString() methods but can be used for any purpose, e.g. custom GUI representation of a property)
 * Add virtual component method that is exclusively called in editor only when manual changes are made to the component.
 * Create a lightweight UI layout system
+* Scroll bars for NeuronGUI windows and layout elements.
